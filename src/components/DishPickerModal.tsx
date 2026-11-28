@@ -10,7 +10,7 @@ interface DishPickerModalProps {
   onSaveDay: (updatedDay: PlanDay) => void;
 }
 
-type PickerTab = 'lauk' | 'sayur' | 'lengkap' | 'tidak_masak';
+type PickerTab = 'sayur' | 'lauk' | 'lengkap' | 'tidak_masak';
 
 export const DishPickerModal: React.FC<DishPickerModalProps> = ({
   isOpen,
@@ -21,9 +21,10 @@ export const DishPickerModal: React.FC<DishPickerModalProps> = ({
   if (!isOpen) return null;
 
   const [activeTab, setActiveTab] = useState<PickerTab>(
-    !day.isCook ? 'tidak_masak' : day.dishType === 'single' ? 'lengkap' : 'lauk'
+    !day.isCook ? 'tidak_masak' : day.dishType === 'single' ? 'lengkap' : 'sayur'
   );
-  const [selectedLaukId, setSelectedLaukId] = useState<string>(day.laukId || 'ayam-kecap');
+  // selectedLaukId can be string id or 'none' (Tanpa lauk)
+  const [selectedLaukId, setSelectedLaukId] = useState<string>(day.laukId || 'none');
   const [selectedSayurId, setSelectedSayurId] = useState<string>(day.sayurId || 'sayur-bening-bayam');
   const [selectedSingleId, setSelectedSingleId] = useState<string>(day.singleId || 'nasi-goreng-telur');
   const [isCookDraft, setIsCookDraft] = useState<boolean>(day.isCook);
@@ -66,12 +67,17 @@ export const DishPickerModal: React.FC<DishPickerModalProps> = ({
         sayurId: undefined
       };
     } else {
+      // Menu kombinasi Sayur & Lauk
+      // Rule: Sayur WAJIB ada (selectedSayurId)
+      // Lauk opsional: jika 'none', maka laukId undefined (hanya sayur)
+      const finalLaukId = selectedLaukId && selectedLaukId !== 'none' ? selectedLaukId : undefined;
+
       updatedDay = {
         ...day,
         isCook: true,
         dishType: 'combo',
-        laukId: selectedLaukId,
-        sayurId: selectedSayurId,
+        sayurId: selectedSayurId || 'sayur-bening-bayam',
+        laukId: finalLaukId,
         singleId: undefined
       };
     }
@@ -126,16 +132,6 @@ export const DishPickerModal: React.FC<DishPickerModalProps> = ({
 
         <div className="grid grid-cols-4 border-b border-[#E6DED3] bg-[#F4EFE6] text-center text-[11.5px] font-medium font-sans">
           <button
-            onClick={() => handleTabSelect('lauk')}
-            className={`py-2.5 transition border-b-2 ${
-              activeTab === 'lauk'
-                ? 'bg-white text-[#235235] border-[#235235] font-semibold'
-                : 'text-[#5E665E] border-transparent hover:text-[#0D2214]'
-            }`}
-          >
-            Lauk
-          </button>
-          <button
             onClick={() => handleTabSelect('sayur')}
             className={`py-2.5 transition border-b-2 ${
               activeTab === 'sayur'
@@ -144,6 +140,16 @@ export const DishPickerModal: React.FC<DishPickerModalProps> = ({
             }`}
           >
             Sayur
+          </button>
+          <button
+            onClick={() => handleTabSelect('lauk')}
+            className={`py-2.5 transition border-b-2 ${
+              activeTab === 'lauk'
+                ? 'bg-white text-[#235235] border-[#235235] font-semibold'
+                : 'text-[#5E665E] border-transparent hover:text-[#0D2214]'
+            }`}
+          >
+            Lauk
           </button>
           <button
             onClick={() => handleTabSelect('lengkap')}
@@ -180,21 +186,21 @@ export const DishPickerModal: React.FC<DishPickerModalProps> = ({
             </div>
           )}
 
-          {activeTab === 'lauk' && (
+          {activeTab === 'sayur' && (
             <div className="space-y-1.5">
               <p className="text-[11.5px] text-[#5E665E] mb-2">
-                Pilih lauk pendamping sayur:{' '}
+                Pilih menu sayur wajib:{' '}
                 <strong className="text-[#235235]">
-                  (Sayur aktif tetap dipertahankan)
+                  (Menu sayur harus dipilih)
                 </strong>
               </p>
-              {filteredLauk.map((recipe) => {
-                const isSelected = selectedLaukId === recipe.id;
+              {filteredSayur.map((recipe) => {
+                const isSelected = selectedSayurId === recipe.id;
                 return (
                   <button
                     key={recipe.id}
-                    onClick={() => setSelectedLaukId(recipe.id)}
-                    className={`w-full text-left p-3 rounded-xl border flex items-center justify-between transition ${
+                    onClick={() => setSelectedSayurId(recipe.id)}
+                    className={`w-full text-left p-3 rounded-xl border flex items-center justify-between transition cursor-pointer ${
                       isSelected
                         ? 'bg-[#EBF3ED] border-[#235235] text-[#235235] shadow-xs'
                         : 'bg-white border-[#E6DED3] text-[#1D2A20] hover:bg-[#FAF5ED]'
@@ -215,21 +221,39 @@ export const DishPickerModal: React.FC<DishPickerModalProps> = ({
             </div>
           )}
 
-          {activeTab === 'sayur' && (
+          {activeTab === 'lauk' && (
             <div className="space-y-1.5">
               <p className="text-[11.5px] text-[#5E665E] mb-2">
-                Pilih sayur pendamping lauk:{' '}
-                <strong className="text-[#235235]">
-                  (Lauk aktif tetap dipertahankan)
-                </strong>
+                Pilih lauk pendamping sayur (opsional):
               </p>
-              {filteredSayur.map((recipe) => {
-                const isSelected = selectedSayurId === recipe.id;
+
+              {/* Opsi Tanpa Lauk */}
+              <button
+                onClick={() => setSelectedLaukId('none')}
+                className={`w-full text-left p-3 rounded-xl border flex items-center justify-between transition cursor-pointer ${
+                  selectedLaukId === 'none'
+                    ? 'bg-[#EBF3ED] border-[#235235] text-[#235235] shadow-xs'
+                    : 'bg-white border-[#E6DED3] text-[#1D2A20] hover:bg-[#FAF5ED]'
+                }`}
+              >
+                <div>
+                  <span className="font-sans font-semibold text-[13.5px] block text-[#B95D43]">
+                    Tanpa lauk (Hanya sayur saja)
+                  </span>
+                  <span className="text-[11px] text-[#5E665E]">
+                    Masak menu sayur saja tanpa lauk pendamping
+                  </span>
+                </div>
+                {selectedLaukId === 'none' && <Check className="w-4 h-4 text-[#235235] flex-shrink-0" />}
+              </button>
+
+              {filteredLauk.map((recipe) => {
+                const isSelected = selectedLaukId === recipe.id;
                 return (
                   <button
                     key={recipe.id}
-                    onClick={() => setSelectedSayurId(recipe.id)}
-                    className={`w-full text-left p-3 rounded-xl border flex items-center justify-between transition ${
+                    onClick={() => setSelectedLaukId(recipe.id)}
+                    className={`w-full text-left p-3 rounded-xl border flex items-center justify-between transition cursor-pointer ${
                       isSelected
                         ? 'bg-[#EBF3ED] border-[#235235] text-[#235235] shadow-xs'
                         : 'bg-white border-[#E6DED3] text-[#1D2A20] hover:bg-[#FAF5ED]'

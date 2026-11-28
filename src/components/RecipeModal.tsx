@@ -24,8 +24,9 @@ export const RecipeModal: React.FC<RecipeModalProps> = ({
   if (day.dishType === 'single' && single) {
     availableRecipes.push(single);
   } else {
-    if (lauk) availableRecipes.push(lauk);
+    // Sayur first, then Lauk (if available)
     if (sayur) availableRecipes.push(sayur);
+    if (lauk) availableRecipes.push(lauk);
   }
 
   const [activeRecipeId, setActiveRecipeId] = useState<string>(
