@@ -488,6 +488,7 @@ export const RECIPES: Recipe[] = [
     name: 'Mie goreng jawa',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/mie-goreng-jawa.webp',
     ingredients: [
       { id: 'mie_telur', name: 'Mie telur', amount: 200, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'kol', name: 'Kol iris', amount: 80, unit: 'gram', category: 'sayur_buah' },
