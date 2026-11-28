@@ -1,0 +1,529 @@
+import type { Recipe } from '../types';
+
+export const RECIPES: Recipe[] = [
+  // ================= 10+ LAUK =================
+  {
+    id: 'ayam-kecap',
+    name: 'Ayam Kecap',
+    category: 'lauk',
+    defaultServings: 2,
+    image: '/images/ayam-kecap-desktop.jpg',
+    ingredients: [
+      { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'bawang_bombay', name: 'Bawang bombay', amount: 0.5, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'jahe', name: 'Jahe', amount: 1, unit: 'ruas', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam & penyedap', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
+    ],
+    steps: [
+      'Goreng ayam hingga setengah matang, lalu tiriskan.',
+      'Tumis irisan bawang bombay, bawang putih, dan jahe hingga harum.',
+      'Masukkan ayam goreng, kecap manis, merica, dan sedikit air.',
+      'Masak dengan api kecil hingga kuah mengental dan bumbu meresap.'
+    ]
+  },
+  {
+    id: 'telur-dadar',
+    name: 'Telur Dadar',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'telur', name: 'Telur ayam', amount: 3, unit: 'butir', category: 'lauk_protein' },
+      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam & lada', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Kocok telur bersama irisan daun bawang, bawang merah, cabai, dan garam hingga berbusa.',
+      'Panaskan minyak cukup banyak di wajan.',
+      'Tuang adonan telur, goreng hingga pinggirannya kecokelatan renyah dan bagian tengah matang bersarang.',
+      'Balik perlahan, angkat dan tiriskan.'
+    ]
+  },
+  {
+    id: 'tempe-orek',
+    name: 'Tempe Orek',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'gula_merah', name: 'Gula merah sisir', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'lengkuas', name: 'Lengkuas memar', amount: 1, unit: 'ruas', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 50, unit: 'ml', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Potong tempe korek api kecil, goreng hingga kering atau setengah kering sesuai selera, tiriskan.',
+      'Tumis bawang merah, bawang putih, cabai, daun salam, dan lengkuas sampai harum.',
+      'Masukkan gula merah, kecap manis, dan sedikit air, masak sampai berserabut karamel.',
+      'Masukkan tempe goreng, aduk cepat hingga bumbu membalut rata dan kering.'
+    ]
+  },
+  {
+    id: 'tahu-kecap',
+    name: 'Tahu Kecap',
+    category: 'lauk',
+    defaultServings: 2,
+    image: '/images/tahu-kecap-tumis-kangkung.jpg',
+    ingredients: [
+      { id: 'tahu_putih', name: 'Tahu putih', amount: 4, unit: 'kotak', category: 'lauk_protein' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
+    ],
+    steps: [
+      'Potong dadu tahu putih, goreng hingga berkulit keemasan, tiriskan.',
+      'Tumis bawang merah, bawang putih, dan cabai merah hingga wangi.',
+      'Masukkan tahu goreng, beri kecap manis, sedikit air, garam, dan merica.',
+      'Aduk rata hingga bumbu terserap, taburi daun bawang iris sebelum diangkat.'
+    ]
+  },
+  {
+    id: 'ayam-goreng-lengkuas',
+    name: 'Ayam Goreng Lengkuas',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'ayam', name: 'Daging ayam', amount: 350, unit: 'gram', category: 'lauk_protein' },
+      { id: 'lengkuas', name: 'Lengkuas parut', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 4, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'kunyit', name: 'Kunyit bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'serai', name: 'Serai memar', amount: 1, unit: 'batang', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 2, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 150, unit: 'ml', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Ungkep ayam bersama bumbu halus, lengkuas parut, serai, daun salam, dan air hingga ayam matang dan empuk.',
+      'Tiriskan ayam dan pisahkan serundeng lengkuasnya.',
+      'Goreng ayam hingga kecokelatan, lalu goreng serundeng lengkuas hingga renyah keemasan.',
+      'Sajikan ayam bertabur serundeng lengkuas gurih.'
+    ]
+  },
+  {
+    id: 'tempe-mendoan',
+    name: 'Tempe Mendoan',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
+      { id: 'tepung_terigu', name: 'Tepung terigu', amount: 6, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'kunyit', name: 'Kunyit bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 100, unit: 'ml', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Iris tipis tempe melebar.',
+      'Campur tepung terigu, bumbu halus, irisan daun bawang, dan air.',
+      'Celupkan tempe ke adonan tepung.',
+      'Goreng sebentar dalam minyak panas.'
+    ]
+  },
+  {
+    id: 'telur-balado',
+    name: 'Telur Balado',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'telur', name: 'Telur ayam', amount: 4, unit: 'butir', category: 'lauk_protein' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 6, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'cabai_rawit', name: 'Cabai rawit merah', amount: 3, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'tomat', name: 'Tomat merah', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Rebus telur hingga matang, kupas kulitnya lalu goreng sebentar.',
+      'Tumis sambal balado hingga harum tidak langu.',
+      'Masukkan telur, beri garam dan gula, aduk rata.'
+    ]
+  },
+  {
+    id: 'ikan-kembung-goreng',
+    name: 'Ikan Kembung Goreng',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'ikan_kembung', name: 'Ikan kembung segar', amount: 2, unit: 'ekor', category: 'lauk_protein' },
+      { id: 'jeruk_nipis', name: 'Jeruk nipis', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'kunyit', name: 'Kunyit bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 150, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam', amount: 1, unit: 'sdt', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Bersihkan ikan, lumuri jeruk nipis dan garam.',
+      'Balurkan bumbu marinasi kunyit dan ketumbar.',
+      'Goreng hingga kering renyah di kedua sisi.'
+    ]
+  },
+  {
+    id: 'empal-daging',
+    name: 'Empal Daging',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'daging_sapi', name: 'Daging sapi has', amount: 250, unit: 'gram', category: 'lauk_protein' },
+      { id: 'gula_merah', name: 'Gula merah sisir', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 2, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 100, unit: 'ml', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Rebus daging sapi hingga empuk, lalu iris pipih searah serat.',
+      'Ungkep bersama bumbu halus dan gula merah hingga meresap.',
+      'Goreng sebentar dalam minyak panas.'
+    ]
+  },
+  {
+    id: 'perkedel-kentang',
+    name: 'Perkedel Kentang',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'kentang', name: 'Kentang', amount: 3, unit: 'buah', category: 'sayur_buah' },
+      { id: 'daging_sapi', name: 'Daging sapi cincang', amount: 50, unit: 'gram', category: 'lauk_protein' },
+      { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
+      { id: 'daun_seledri', name: 'Daun seledri', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 100, unit: 'ml', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Goreng kentang lalu haluskan.',
+      'Campur dengan tumisan daging cincang, seledri, kuning telur, dan garam.',
+      'Bentuk bulatan, celup putih telur lalu goreng.'
+    ]
+  },
+  {
+    id: 'tongkol-suwir-pedas',
+    name: 'Tongkol Suwir Pedas',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'ikan_tongkol', name: 'Ikan tongkol pindang', amount: 200, unit: 'gram', category: 'lauk_protein' },
+      { id: 'kemangi', name: 'Daun kemangi', amount: 1, unit: 'ikat', category: 'sayur_buah' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 5, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'cabai_rawit', name: 'Cabai rawit merah', amount: 4, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Suwir ikan tongkol goreng.',
+      'Tumis bumbu cabai ulek kasar hingga harum.',
+      'Masukkan tongkol dan daun kemangi, aduk hingga layu.'
+    ]
+  },
+  {
+    id: 'tahu-tempe-bacem',
+    name: 'Tahu & Tempe Bacem',
+    category: 'lauk',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'tahu_putih', name: 'Tahu putih', amount: 3, unit: 'kotak', category: 'lauk_protein' },
+      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
+      { id: 'gula_merah', name: 'Gula merah sisir', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Rebus tahu dan tempe bersama bumbu halus, kecap, dan gula merah hingga air menyusut.',
+      'Goreng sebentar sebelum disajikan.'
+    ]
+  },
+
+  // ================= 8+ SAYUR =================
+  {
+    id: 'sayur-bening-bayam',
+    name: 'Sayur Bening',
+    category: 'sayur',
+    defaultServings: 2,
+    image: '/images/ayam-kecap-desktop.jpg',
+    ingredients: [
+      { id: 'bayam', name: 'Bayam hijau segar', amount: 1, unit: 'ikat', category: 'sayur_buah' },
+      { id: 'jagung_manis', name: 'Jagung manis', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'temu_kunci', name: 'Temu kunci memar', amount: 1, unit: 'ruas', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam & gula pasir', amount: 1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
+    ],
+    steps: [
+      'Didihkan air, masukkan jagung manis, bawang merah, bawang putih, dan temu kunci.',
+      'Setelah jagung empuk manis, masukkan bayam, garam, dan gula.',
+      'Masak 1-2 menit saja agar bayam tetap segar.'
+    ]
+  },
+  {
+    id: 'tumis-kangkung',
+    name: 'Tumis Kangkung',
+    category: 'sayur',
+    defaultServings: 2,
+    image: '/images/tahu-kecap-tumis-kangkung.jpg',
+    ingredients: [
+      { id: 'kangkung', name: 'Kangkung segar', amount: 1, unit: 'ikat', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'saus_tiram', name: 'Saus tiram', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'tomat', name: 'Tomat merah', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Tumis irisan bawang dan cabai merah hingga wangi.',
+      'Gunakan api besar, masukkan kangkung dan saus tiram.',
+      'Aduk cepat hingga layu renyah.'
+    ]
+  },
+  {
+    id: 'tumis-buncis',
+    name: 'Tumis Buncis',
+    category: 'sayur',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'buncis', name: 'Buncis muda', amount: 150, unit: 'gram', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'saus_tiram', name: 'Saus tiram', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Iris serong buncis muda.',
+      'Tumis bawang merah, bawang putih, dan cabai merah hingga harum.',
+      'Masukkan buncis dan saus tiram dengan sedikit air, oseng cepat hingga renyah.'
+    ]
+  },
+  {
+    id: 'sayur-sop',
+    name: 'Sayur Sop',
+    category: 'sayur',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'wortel', name: 'Wortel', amount: 2, unit: 'buah', category: 'sayur_buah' },
+      { id: 'kentang', name: 'Kentang', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'kol', name: 'Kol / kubis', amount: 100, unit: 'gram', category: 'sayur_buah' },
+      { id: 'buncis', name: 'Buncis', amount: 50, unit: 'gram', category: 'sayur_buah' },
+      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'daun_seledri', name: 'Daun seledri', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih tumis', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Didihkan air/kaldu, masukkan kentang dan wortel hingga setengah matang.',
+      'Masukkan tumisan bawang putih dan merica.',
+      'Tambahkan buncis, kol, dan daun bawang seledri.'
+    ]
+  },
+  {
+    id: 'sayur-asem',
+    name: 'Sayur Asem',
+    category: 'sayur',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'labu_siam', name: 'Labu siam', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
+      { id: 'jagung_manis', name: 'Jagung manis', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'kacang_panjang', name: 'Kacang panjang', amount: 4, unit: 'lonjor', category: 'sayur_buah' },
+      { id: 'asam_jawa', name: 'Asam jawa', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 2, unit: 'lembar', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Didihkan air bersama bumbu halus, daun salam, dan lengkuas.',
+      'Masukkan jagung manis, labu siam, kacang panjang, dan air asam jawa.',
+      'Beri garam dan gula hingga rasa asam segar seimbang.'
+    ]
+  },
+  {
+    id: 'capcay-kuah',
+    name: 'Capcay',
+    category: 'sayur',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'wortel', name: 'Wortel', amount: 2, unit: 'buah', category: 'sayur_buah' },
+      { id: 'kembang_kol', name: 'Kembang kol', amount: 80, unit: 'gram', category: 'sayur_buah' },
+      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
+      { id: 'bawang_bombay', name: 'Bawang bombay', amount: 0.5, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'saus_tiram', name: 'Saus tiram', amount: 1.5, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Tumis bawang bombay dan bawang putih cincang hingga wangi.',
+      'Masukkan wortel dan kembang kol dengan sedikit air dan saus tiram.',
+      'Tambahkan sawi hijau, aduk cepat hingga matang renyah.'
+    ]
+  },
+  {
+    id: 'lodeh-labu-siam',
+    name: 'Sayur Lodeh',
+    category: 'sayur',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'labu_siam', name: 'Labu siam', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
+      { id: 'santan', name: 'Santan kelapa', amount: 65, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Didihkan air bersama bumbu halus dan daun salam.',
+      'Masukkan labu siam dan tempe hingga empuk.',
+      'Tuangkan santan, aduk perlahan agar santan tidak pecah.'
+    ]
+  },
+  {
+    id: 'oseng-tauge-tahu',
+    name: 'Oseng Tauge Tahu',
+    category: 'sayur',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'tauge', name: 'Tauge panjang segar', amount: 150, unit: 'gram', category: 'sayur_buah' },
+      { id: 'tahu_putih', name: 'Tahu putih', amount: 2, unit: 'kotak', category: 'lauk_protein' },
+      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'saus_tiram', name: 'Saus tiram', amount: 1, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Tumis bawang putih dan cabai merah hingga harum.',
+      'Masukkan tauge, tahu goreng setengah matang, dan daun bawang.',
+      'Beri saus tiram, oseng cepat dengan api besar 1 menit.'
+    ]
+  },
+
+  // ================= 6 HIDANGAN LENGKAP =================
+  {
+    id: 'soto-ayam',
+    name: 'Soto ayam',
+    category: 'lengkap',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
+      { id: 'kol', name: 'Kol iris halus', amount: 80, unit: 'gram', category: 'sayur_buah' },
+      { id: 'tauge', name: 'Tauge pendek', amount: 60, unit: 'gram', category: 'sayur_buah' },
+      { id: 'telur', name: 'Telur ayam rebus', amount: 2, unit: 'butir', category: 'lauk_protein' },
+      { id: 'jeruk_nipis', name: 'Jeruk nipis', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'kunyit', name: 'Kunyit segar', amount: 1, unit: 'ruas', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Rebus ayam hingga empuk, suwir-suwir dagingnya.',
+      'Tumis bumbu halus kuning bersama serai dan daun jeruk sampai harum.',
+      'Masukkan tumisan bumbu ke dalam kuah kaldu.',
+      'Tata kol, tauge, suwiran ayam, telur, siram kuah panas.'
+    ]
+  },
+  {
+    id: 'bihun-goreng-sayur',
+    name: 'Bihun goreng sayur',
+    category: 'lengkap',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'bihun', name: 'Bihun beras kering', amount: 150, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
+      { id: 'kol', name: 'Kol / kubis', amount: 80, unit: 'gram', category: 'sayur_buah' },
+      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
+      { id: 'wortel', name: 'Wortel iris korek', amount: 1, unit: 'buah', category: 'sayur_buah' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Seduh bihun dengan air hangat hingga lembut, tiriskan.',
+      'Tumis bawang dan buat orak-arik telur.',
+      'Masukkan sayuran, lalu bihun, bumbui kecap manis dan garam, aduk rata.'
+    ]
+  },
+  {
+    id: 'nasi-goreng-telur',
+    name: 'Nasi goreng telur',
+    category: 'lengkap',
+    defaultServings: 2,
+    image: '/images/nasi-goreng-telur.jpg',
+    ingredients: [
+      { id: 'beras', name: 'Beras / nasi putih dingin', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Goreng telur mata sapi, sisihkan.',
+      'Tumis irisan bawang, buat orak-arik telur di samping wajan.',
+      'Masukkan nasi dingin, beri kecap manis dan saus tiram, aduk rata dengan api besar.'
+    ]
+  },
+  {
+    id: 'mie-goreng-jawa',
+    name: 'Mie goreng jawa',
+    category: 'lengkap',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'mie_telur', name: 'Mie telur', amount: 200, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'kol', name: 'Kol iris', amount: 80, unit: 'gram', category: 'sayur_buah' },
+      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
+      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' }
+    ],
+    steps: [
+      'Rebus mie telur hingga kenyal al dente, tiriskan.',
+      'Tumis bumbu halus kemiri dan bawang putih, masukkan telur dan sayuran.',
+      'Masukkan mie dan kecap manis, masak hingga bumbu meresap.'
+    ]
+  },
+  {
+    id: 'nasi-gila',
+    name: 'Nasi gila',
+    category: 'lengkap',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'beras', name: 'Beras / nasi putih pulen', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'sosis_sapi', name: 'Sosis sapi', amount: 3, unit: 'buah', category: 'lauk_protein' },
+      { id: 'bakso_sapi', name: 'Bakso sapi', amount: 4, unit: 'buah', category: 'lauk_protein' },
+      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
+      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' }
+    ],
+    steps: [
+      'Tumis bawang bombay dan bawang putih, masukkan sosis, bakso, dan telur orak-arik.',
+      'Tambahkan sawi hijau, saus tiram, dan kecap manis.',
+      'Tuangkan di atas nasi hangat.'
+    ]
+  },
+  {
+    id: 'kwetiau-kuah-telur',
+    name: 'Kwetiau kuah telur',
+    category: 'lengkap',
+    defaultServings: 2,
+    ingredients: [
+      { id: 'kwetiau', name: 'Kwetiau basah', amount: 250, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
+      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
+      { id: 'wortel', name: 'Wortel iris tipis', amount: 1, unit: 'buah', category: 'sayur_buah' }
+    ],
+    steps: [
+      'Tumis bawang putih, tuang air kaldu dan kocokan telur.',
+      'Masukkan sayuran dan kwetiau, masak sebentar lalu angkat.'
+    ]
+  }
+];
+
+export const RECIPES_BY_ID = RECIPES.reduce<Record<string, Recipe>>((acc, r) => {
+  acc[r.id] = r;
+  return acc;
+}, {});
+
+export const LAUK_RECIPES = RECIPES.filter(r => r.category === 'lauk');
+export const SAYUR_RECIPES = RECIPES.filter(r => r.category === 'sayur');
+export const LENGKAP_RECIPES = RECIPES.filter(r => r.category === 'lengkap');

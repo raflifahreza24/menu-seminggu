@@ -1,0 +1,44 @@
+@import "./fonts.css";
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Lora', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --color-cream-bg: #FAF5ED;
+  --color-cream-card: #FFFFFF;
+  --color-cream-card-subtle: #FDFBF7;
+  --color-dark-green: #235235;
+  --color-dark-green-hover: #1b4129;
+  --color-dark-forest: #0D2214;
+  --color-text-title: #0D2214;
+  --color-text-body: #4A4E49;
+  --color-text-muted: #6B7269;
+  --color-tag-terracotta: #B95D43;
+  --color-border-beige: #E6DED3;
+}
+
+:root {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #FAF5ED;
+  color: #0D2214;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FAF5ED;
+  color: #0D2214;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar for clean mobile feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8CFBE;
+  border-radius: 9999px;
+}
