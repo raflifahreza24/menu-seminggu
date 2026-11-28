@@ -39,8 +39,7 @@ export const NextMenuSection: React.FC<NextMenuSectionProps> = ({
           } else if (day.dishType === 'single' && day.singleId) {
             const single = RECIPES_BY_ID[day.singleId];
             dishName = single?.name || 'Hidangan Lengkap';
-            if (single?.image) imageSrc = single.image;
-            else if (day.singleId === 'nasi-goreng-telur') imageSrc = '/images/nasi-goreng-telur.jpg';
+            imageSrc = single?.image || '';
           } else {
             const lauk = day.laukId ? RECIPES_BY_ID[day.laukId] : null;
             const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId] : null;
@@ -71,12 +70,16 @@ export const NextMenuSection: React.FC<NextMenuSectionProps> = ({
               }}
               className="w-full text-left bg-white border border-[#E6DED3] rounded-2xl p-2.5 flex items-center gap-3 hover:border-[#D0C5B7] active:scale-[0.99] transition shadow-[0_1px_3px_rgba(0,0,0,0.02)] group"
             >
-              <div className="w-[100px] h-[64px] rounded-lg overflow-hidden flex-shrink-0 bg-neutral-100">
-                <img
-                  src={imageSrc}
-                  alt={dishName}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200"
-                />
+              <div className="w-[100px] h-[64px] rounded-lg overflow-hidden flex-shrink-0 bg-[#F4EFE6] flex items-center justify-center">
+                {imageSrc ? (
+                  <img
+                    src={imageSrc}
+                    alt={dishName}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-200"
+                  />
+                ) : (
+                  <span className="text-2xl">🍲</span>
+                )}
               </div>
 
               <div className="flex-1 min-w-0 pr-1">

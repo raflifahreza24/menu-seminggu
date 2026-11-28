@@ -425,7 +425,6 @@ export const RECIPES: Recipe[] = [
     name: 'Soto ayam',
     category: 'lengkap',
     defaultServings: 2,
-    image: '/images/dishes/soto-ayam.jpg',
     ingredients: [
       { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
       { id: 'kol', name: 'Kol iris halus', amount: 80, unit: 'gram', category: 'sayur_buah' },
@@ -448,7 +447,6 @@ export const RECIPES: Recipe[] = [
     name: 'Bihun goreng sayur',
     category: 'lengkap',
     defaultServings: 2,
-    image: '/images/dishes/bihun-goreng-sayur.jpg',
     ingredients: [
       { id: 'bihun', name: 'Bihun beras kering', amount: 150, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
@@ -468,7 +466,6 @@ export const RECIPES: Recipe[] = [
     name: 'Nasi goreng telur',
     category: 'lengkap',
     defaultServings: 2,
-    image: '/images/nasi-goreng-telur.jpg',
     ingredients: [
       { id: 'beras', name: 'Beras / nasi putih dingin', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
@@ -488,7 +485,6 @@ export const RECIPES: Recipe[] = [
     name: 'Mie goreng jawa',
     category: 'lengkap',
     defaultServings: 2,
-    image: '/images/dishes/mie-goreng-jawa.jpg',
     ingredients: [
       { id: 'mie_telur', name: 'Mie telur', amount: 200, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'kol', name: 'Kol iris', amount: 80, unit: 'gram', category: 'sayur_buah' },
@@ -507,7 +503,6 @@ export const RECIPES: Recipe[] = [
     name: 'Nasi gila',
     category: 'lengkap',
     defaultServings: 2,
-    image: '/images/dishes/nasi-gila.jpg',
     ingredients: [
       { id: 'beras', name: 'Beras / nasi putih pulen', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'sosis_sapi', name: 'Sosis sapi', amount: 3, unit: 'buah', category: 'lauk_protein' },
@@ -526,7 +521,6 @@ export const RECIPES: Recipe[] = [
     name: 'Kwetiau kuah telur',
     category: 'lengkap',
     defaultServings: 2,
-    image: '/images/dishes/kwetiau-kuah-telur.jpg',
     ingredients: [
       { id: 'kwetiau', name: 'Kwetiau basah', amount: 250, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },

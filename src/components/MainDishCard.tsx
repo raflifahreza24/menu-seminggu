@@ -29,11 +29,7 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
   } else if (day.dishType === 'single' && day.singleId) {
     const singleRecipe = RECIPES_BY_ID[day.singleId];
     dishName = singleRecipe?.name || 'Hidangan Lengkap';
-    if (singleRecipe?.image) {
-      imageSrc = singleRecipe.image;
-    } else if (day.singleId === 'nasi-goreng-telur') {
-      imageSrc = '/images/nasi-goreng-telur.jpg';
-    }
+    imageSrc = singleRecipe?.image || '';
   } else {
     const lauk = day.laukId ? RECIPES_BY_ID[day.laukId] : null;
     const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId] : null;
@@ -72,12 +68,24 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
         <div className="bg-white rounded-2xl border border-[#E6DED3] overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col w-full lg:w-[557px] lg:h-[460px]">
           {/* Photo Container */}
           {day.isCook ? (
-            <div className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-neutral-100 flex-shrink-0 group">
-              <img
-                src={imageSrc}
-                alt={dishName}
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-102"
-              />
+            <div className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-[#FAF5ED] flex-shrink-0 group">
+              {imageSrc ? (
+                <img
+                  src={imageSrc}
+                  alt={dishName}
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-102"
+                />
+              ) : (
+                <div className="w-full h-full bg-[#F4EFE6] flex flex-col items-center justify-center p-6 text-center border-b border-[#E6DED3]">
+                  <span className="text-4xl mb-2">🍲</span>
+                  <p className="font-serif font-bold text-[20px] text-[#0D2214]">
+                    {dishName}
+                  </p>
+                  <p className="text-[12.5px] text-[#5E665E] max-w-[280px] mt-1 leading-snug">
+                    Menu Hidangan Lengkap
+                  </p>
+                </div>
+              )}
 
               {/* Side Lauk Badge Thumbnail - CLICKABLE TO OPEN MODAL */}
               {sideImageSrc && (

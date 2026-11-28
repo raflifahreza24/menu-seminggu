@@ -13,7 +13,6 @@ const STATIC_ASSETS = [
   '/fonts/lora-600-normal.woff2',
   '/fonts/lora-700-normal.woff2',
   '/images/ayam-kecap-sayur-bening.jpg',
-  '/images/nasi-goreng-telur.jpg',
   '/images/tahu-kecap-tumis-kangkung.jpg',
   '/images/logo-leaf.png'
 ];
