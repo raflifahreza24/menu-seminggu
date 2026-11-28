@@ -526,6 +526,7 @@ export const RECIPES: Recipe[] = [
     name: 'Kwetiau kuah telur',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/kwetiau-kuah-telur.webp',
     ingredients: [
       { id: 'kwetiau', name: 'Kwetiau basah', amount: 250, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
