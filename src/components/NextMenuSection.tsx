@@ -45,17 +45,15 @@ export const NextMenuSection: React.FC<NextMenuSectionProps> = ({
             const lauk = day.laukId ? RECIPES_BY_ID[day.laukId] : null;
             const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId] : null;
             if (lauk && sayur) {
-              if (lauk.id === 'ayam-kecap' && sayur.id === 'sayur-bening-bayam') {
-                dishName = 'Ayam kecap & sayur bening';
-                imageSrc = '/images/ayam-kecap-sayur-bening.jpg';
-              } else {
-                dishName = `${sayur.name} & ${lauk.name.toLowerCase()}`;
-                if (sayur.image && sayur.image !== '/images/ayam-kecap-desktop.jpg') {
-                  imageSrc = sayur.image;
-                } else if (lauk.image) {
-                  imageSrc = lauk.image;
-                }
+              dishName = `${sayur.name} & ${lauk.name.toLowerCase()}`;
+              if (sayur.image && sayur.image !== '/images/ayam-kecap-desktop.jpg') {
+                imageSrc = sayur.image;
+              } else if (lauk.image) {
+                imageSrc = lauk.image;
               }
+            } else if (sayur) {
+              dishName = sayur.name;
+              if (sayur.image) imageSrc = sayur.image;
             } else if (lauk) {
               dishName = lauk.name;
               if (lauk.image) imageSrc = lauk.image;

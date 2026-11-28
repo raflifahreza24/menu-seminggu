@@ -36,11 +36,7 @@ export const WeeklyScheduleCard: React.FC<WeeklyScheduleCardProps> = ({
             const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId] : null;
 
             if (lauk && sayur) {
-              if (lauk.id === 'ayam-kecap' && sayur.id === 'sayur-bening-bayam') {
-                dishName = 'Ayam kecap & sayur bening';
-              } else {
-                dishName = `${sayur.name} & ${lauk.name.toLowerCase()}`;
-              }
+              dishName = `${sayur.name} & ${lauk.name.toLowerCase()}`;
             } else if (lauk) {
               dishName = lauk.name;
             } else if (sayur) {

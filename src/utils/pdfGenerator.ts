@@ -99,11 +99,7 @@ export function generatePdf(
       const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId]?.name : null;
       doc.setTextColor(textTitle);
       if (lauk && sayur) {
-        if (day.laukId === 'ayam-kecap' && day.sayurId === 'sayur-bening-bayam') {
-          doc.text('Ayam kecap & sayur bening', margin + 4, y + 11);
-        } else {
-          doc.text(`${sayur} & ${lauk.toLowerCase()}`, margin + 4, y + 11);
-        }
+        doc.text(`${sayur} & ${lauk.toLowerCase()}`, margin + 4, y + 11);
       } else if (lauk) {
         doc.text(lauk, margin + 4, y + 11);
       } else if (sayur) {
