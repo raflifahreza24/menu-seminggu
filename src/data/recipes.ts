@@ -425,6 +425,7 @@ export const RECIPES: Recipe[] = [
     name: 'Soto ayam',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/soto-ayam.webp',
     ingredients: [
       { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
       { id: 'kol', name: 'Kol iris halus', amount: 80, unit: 'gram', category: 'sayur_buah' },
