@@ -25,16 +25,22 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
 }) => {
   const [modalData, setModalData] = useState<ImageModalState | null>(null);
 
-  // Close modal on Escape key
+  // Close modal on Escape key & prevent body scroll on mobile
   useEffect(() => {
     if (!modalData) return;
+    const originalOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setModalData(null);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    return () => {
+      document.body.style.overflow = originalOverflow;
+      window.removeEventListener('keydown', handleKeyDown);
+    };
   }, [modalData]);
 
   let dishName = '';
@@ -130,8 +136,16 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
                     alt={dishName}
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-103"
                   />
-                  {/* Subtle Zoom Badge on Hover */}
-                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-all duration-200 pointer-events-none flex items-center justify-center">
+                  {/* Zoom Indicator: gently visible on mobile, smooth hover on desktop */}
+                  <div className="absolute top-2.5 right-2.5 z-10 pointer-events-none">
+                    <span className="bg-black/50 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-200 text-white backdrop-blur-xs text-[11px] font-medium py-1 px-2.5 rounded-full shadow-md flex items-center gap-1 border border-white/20">
+                      <ZoomIn size={12} />
+                      <span className="hidden xs:inline sm:inline">Lihat foto</span>
+                    </span>
+                  </div>
+
+                  {/* Desktop Center Zoom Badge on Hover */}
+                  <div className="hidden sm:flex absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-all duration-200 pointer-events-none items-center justify-center">
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-200 bg-white/95 text-[#0D2214] backdrop-blur-xs text-[12.5px] font-medium py-1.5 px-4 rounded-full shadow-lg flex items-center gap-1.5 border border-[#E6DED3]">
                       <ZoomIn size={14} className="text-[#235235]" />
                       Lihat foto
@@ -247,28 +261,28 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
         </div>
       </div>
 
-      {/* POPUP / MODAL DETAIL GAMBAR & NAMA MENU */}
+      {/* POPUP / MODAL DETAIL GAMBAR & NAMA MENU (RESPONSIF MOBILE & DESKTOP) */}
       {modalData && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/65 backdrop-blur-sm animate-fade-in"
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/70 backdrop-blur-sm animate-fade-in"
           onClick={() => setModalData(null)}
           role="dialog"
           aria-modal="true"
           aria-labelledby="image-modal-title"
         >
           <div
-            className="bg-white rounded-3xl overflow-hidden max-w-[500px] w-full shadow-2xl border border-[#E6DED3] animate-scale-up flex flex-col max-h-[92vh]"
+            className="bg-white rounded-2xl sm:rounded-3xl overflow-hidden max-w-[500px] w-full shadow-2xl border border-[#E6DED3] animate-scale-up flex flex-col max-h-[92vh]"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="p-4 px-5 flex items-center justify-between border-b border-[#E6DED3]/70 bg-[#FAF7F2]">
-              <div className="pr-3">
-                <span className="inline-block text-[11px] font-sans font-semibold text-[#B95D43] uppercase tracking-wider mb-0.5">
+            <div className="p-3.5 px-4 sm:p-4 sm:px-5 flex items-center justify-between border-b border-[#E6DED3]/70 bg-[#FAF7F2]">
+              <div className="pr-2 min-w-0 flex-1">
+                <span className="inline-block text-[10.5px] sm:text-[11px] font-sans font-semibold text-[#B95D43] uppercase tracking-wider mb-0.5">
                   {modalData.categoryLabel}
                 </span>
                 <h3
                   id="image-modal-title"
-                  className="font-serif font-bold text-[20px] text-[#0D2214] leading-tight"
+                  className="font-serif font-bold text-[18px] sm:text-[20px] text-[#0D2214] leading-tight truncate sm:whitespace-normal"
                 >
                   {modalData.name}
                 </h3>
@@ -276,16 +290,16 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
               <button
                 type="button"
                 onClick={() => setModalData(null)}
-                className="w-9 h-9 rounded-full bg-white hover:bg-[#F2ECE3] border border-[#E6DED3] flex items-center justify-center text-[#0D2214] transition cursor-pointer flex-shrink-0"
+                className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white hover:bg-[#F2ECE3] active:scale-90 border border-[#E6DED3] flex items-center justify-center text-[#0D2214] transition cursor-pointer flex-shrink-0"
                 title="Tutup"
                 aria-label="Tutup"
               >
-                <X size={18} />
+                <X size={17} />
               </button>
             </div>
 
             {/* Modal Image */}
-            <div className="w-full aspect-[4/3] bg-[#FAF5ED] overflow-hidden flex items-center justify-center">
+            <div className="w-full aspect-[4/3] max-h-[55vh] sm:max-h-none bg-[#FAF5ED] overflow-hidden flex items-center justify-center">
               <img
                 src={modalData.image}
                 alt={modalData.name}
@@ -294,14 +308,14 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
             </div>
 
             {/* Modal Footer */}
-            <div className="p-4 px-5 bg-white flex items-center justify-between border-t border-[#E6DED3]/40">
-              <p className="text-[12.5px] text-[#5E665E] leading-snug">
+            <div className="p-3.5 px-4 sm:p-4 sm:px-5 bg-white flex items-center justify-between border-t border-[#E6DED3]/40 gap-3">
+              <p className="text-[11.5px] sm:text-[12.5px] text-[#5E665E] leading-snug line-clamp-2 sm:line-clamp-none">
                 {modalData.description}
               </p>
               <button
                 type="button"
                 onClick={() => setModalData(null)}
-                className="bg-[#235235] hover:bg-[#1b432a] active:scale-95 text-white text-[13px] font-medium py-1.5 px-5 rounded-xl transition cursor-pointer flex-shrink-0 ml-3"
+                className="bg-[#235235] hover:bg-[#1b432a] active:scale-95 text-white text-[12.5px] sm:text-[13px] font-medium py-1.5 px-4 sm:px-5 rounded-xl transition cursor-pointer flex-shrink-0"
               >
                 Tutup
               </button>
