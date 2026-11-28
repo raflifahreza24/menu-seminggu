@@ -507,6 +507,7 @@ export const RECIPES: Recipe[] = [
     name: 'Nasi gila',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/nasi-gila.webp',
     ingredients: [
       { id: 'beras', name: 'Beras / nasi putih pulen', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'sosis_sapi', name: 'Sosis sapi', amount: 3, unit: 'buah', category: 'lauk_protein' },
