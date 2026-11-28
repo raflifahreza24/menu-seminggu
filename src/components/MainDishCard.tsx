@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, ZoomIn } from 'lucide-react';
 import type { PlanDay } from '../types';
 import { RECIPES_BY_ID } from '../data/recipes';
@@ -10,13 +10,32 @@ interface MainDishCardProps {
   onChangeDish: () => void;
 }
 
+interface ImageModalState {
+  image: string;
+  name: string;
+  categoryLabel: string;
+  description?: string;
+}
+
 export const MainDishCard: React.FC<MainDishCardProps> = ({
   day,
   isToday,
   onViewRecipe,
   onChangeDish
 }) => {
-  const [isLaukModalOpen, setIsLaukModalOpen] = useState(false);
+  const [modalData, setModalData] = useState<ImageModalState | null>(null);
+
+  // Close modal on Escape key
+  useEffect(() => {
+    if (!modalData) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setModalData(null);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [modalData]);
 
   let dishName = '';
   let imageSrc = '/images/ayam-kecap-desktop.jpg';
@@ -62,19 +81,63 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
 
   const tagLabel = isToday ? `Hari ini · ${day.fullDateLabel}` : day.fullDateLabel;
 
+  const handleOpenMainImageModal = () => {
+    if (!imageSrc) return;
+    setModalData({
+      image: imageSrc,
+      name: dishName,
+      categoryLabel: day.dishType === 'single'
+        ? 'Hidangan Lengkap'
+        : (day.sayurId && day.laukId ? 'Menu Utama (Sayur)' : 'Menu Masakan'),
+      description: `Menu masakan untuk hari ${day.dayName}, ${day.fullDateLabel}.`
+    });
+  };
+
+  const handleOpenSideImageModal = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (!sideImageSrc) return;
+    setModalData({
+      image: sideImageSrc,
+      name: sideName || 'Lauk Utama',
+      categoryLabel: 'Lauk Pendamping',
+      description: `Menu pendamping protein untuk hari ${day.dayName}.`
+    });
+  };
+
   return (
     <>
       <div className="px-4 lg:px-0 mb-5 lg:mb-0">
         <div className="bg-white rounded-2xl border border-[#E6DED3] overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col w-full lg:w-[557px] lg:h-[460px]">
           {/* Photo Container */}
           {day.isCook ? (
-            <div className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-[#FAF5ED] flex-shrink-0 group">
+            <div
+              onClick={handleOpenMainImageModal}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  handleOpenMainImageModal();
+                }
+              }}
+              role="button"
+              tabIndex={0}
+              aria-label={`Perbesar foto ${dishName}`}
+              className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-[#FAF5ED] flex-shrink-0 group cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#235235] focus:ring-inset"
+            >
               {imageSrc ? (
-                <img
-                  src={imageSrc}
-                  alt={dishName}
-                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-102"
-                />
+                <>
+                  <img
+                    src={imageSrc}
+                    alt={dishName}
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-103"
+                  />
+                  {/* Subtle Zoom Badge on Hover */}
+                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-all duration-200 pointer-events-none flex items-center justify-center">
+                    <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-200 bg-white/95 text-[#0D2214] backdrop-blur-xs text-[12.5px] font-medium py-1.5 px-4 rounded-full shadow-lg flex items-center gap-1.5 border border-[#E6DED3]">
+                      <ZoomIn size={14} className="text-[#235235]" />
+                      Lihat foto
+                    </span>
+                  </div>
+                </>
               ) : (
                 <div className="w-full h-full bg-[#F4EFE6] flex flex-col items-center justify-center p-6 text-center border-b border-[#E6DED3]">
                   <span className="text-4xl mb-2">🍲</span>
@@ -91,8 +154,8 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
               {sideImageSrc && (
                 <button
                   type="button"
-                  onClick={() => setIsLaukModalOpen(true)}
-                  className="absolute bottom-3 right-3 bg-white/95 backdrop-blur-xs hover:bg-white active:scale-95 p-1 rounded-xl shadow-md flex items-center gap-2 border border-[#E6DED3] max-w-[200px] transition cursor-pointer group/btn"
+                  onClick={handleOpenSideImageModal}
+                  className="absolute bottom-3 right-3 bg-white/95 backdrop-blur-xs hover:bg-white active:scale-95 p-1 rounded-xl shadow-md flex items-center gap-2 border border-[#E6DED3] max-w-[200px] transition cursor-pointer group/btn z-10"
                   title={`Klik untuk melihat foto ${sideName || 'Lauk'}`}
                 >
                   <div className="relative w-11 h-11 rounded-lg overflow-hidden flex-shrink-0">
@@ -118,11 +181,23 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
               )}
             </div>
           ) : (
-            <div className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-[#F7F2E9] flex flex-col items-center justify-center p-6 text-center flex-shrink-0">
+            <div
+              onClick={handleOpenMainImageModal}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  handleOpenMainImageModal();
+                }
+              }}
+              role="button"
+              tabIndex={0}
+              aria-label={`Perbesar foto ${dishName}`}
+              className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-[#F7F2E9] flex flex-col items-center justify-center p-6 text-center flex-shrink-0 cursor-pointer group"
+            >
               <img
                 src="/images/dishes/libur-masak.jpg"
                 alt="Hari Bebas Masak"
-                className="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-multiply"
+                className="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-multiply group-hover:scale-102 transition-transform duration-300"
               />
               <div className="relative z-10 bg-white/90 backdrop-blur-xs px-6 py-4 rounded-2xl border border-[#E6DED3] shadow-sm flex flex-col items-center">
                 <span className="text-3xl mb-1">🍽️</span>
@@ -172,52 +247,61 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
         </div>
       </div>
 
-      {/* POPUP / MODAL GAMBAR LAUK LEBIH BESAR */}
-      {isLaukModalOpen && sideImageSrc && (
+      {/* POPUP / MODAL DETAIL GAMBAR & NAMA MENU */}
+      {modalData && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in"
-          onClick={() => setIsLaukModalOpen(false)}
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/65 backdrop-blur-sm animate-fade-in"
+          onClick={() => setModalData(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="image-modal-title"
         >
           <div
-            className="bg-white rounded-3xl overflow-hidden max-w-[460px] w-full shadow-2xl border border-[#E6DED3] animate-scale-up"
+            className="bg-white rounded-3xl overflow-hidden max-w-[500px] w-full shadow-2xl border border-[#E6DED3] animate-scale-up flex flex-col max-h-[92vh]"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="p-4 px-5 flex items-center justify-between border-b border-[#E6DED3]/60 bg-[#FAF7F2]">
-              <div>
-                <span className="text-[11px] font-sans font-semibold text-[#B95D43] uppercase tracking-wider">
-                  Lauk Utama
+            <div className="p-4 px-5 flex items-center justify-between border-b border-[#E6DED3]/70 bg-[#FAF7F2]">
+              <div className="pr-3">
+                <span className="inline-block text-[11px] font-sans font-semibold text-[#B95D43] uppercase tracking-wider mb-0.5">
+                  {modalData.categoryLabel}
                 </span>
-                <h3 className="font-serif font-bold text-[19px] text-[#0D2214] leading-tight">
-                  {sideName}
+                <h3
+                  id="image-modal-title"
+                  className="font-serif font-bold text-[20px] text-[#0D2214] leading-tight"
+                >
+                  {modalData.name}
                 </h3>
               </div>
               <button
-                onClick={() => setIsLaukModalOpen(false)}
-                className="w-9 h-9 rounded-full bg-white hover:bg-[#F2ECE3] border border-[#E6DED3] flex items-center justify-center text-[#0D2214] transition cursor-pointer"
+                type="button"
+                onClick={() => setModalData(null)}
+                className="w-9 h-9 rounded-full bg-white hover:bg-[#F2ECE3] border border-[#E6DED3] flex items-center justify-center text-[#0D2214] transition cursor-pointer flex-shrink-0"
                 title="Tutup"
+                aria-label="Tutup"
               >
                 <X size={18} />
               </button>
             </div>
 
-            {/* Modal Large Image */}
-            <div className="w-full aspect-[4/3] bg-neutral-100 overflow-hidden">
+            {/* Modal Image */}
+            <div className="w-full aspect-[4/3] bg-[#FAF5ED] overflow-hidden flex items-center justify-center">
               <img
-                src={sideImageSrc}
-                alt={sideName || 'Lauk'}
+                src={modalData.image}
+                alt={modalData.name}
                 className="w-full h-full object-cover"
               />
             </div>
 
             {/* Modal Footer */}
-            <div className="p-4 px-5 bg-white flex items-center justify-between">
-              <p className="text-[12.5px] text-[#5E665E]">
-                Menu pendamping protein untuk {day.dayName}.
+            <div className="p-4 px-5 bg-white flex items-center justify-between border-t border-[#E6DED3]/40">
+              <p className="text-[12.5px] text-[#5E665E] leading-snug">
+                {modalData.description}
               </p>
               <button
-                onClick={() => setIsLaukModalOpen(false)}
-                className="bg-[#235235] hover:bg-[#1b432a] text-white text-[13px] font-medium py-1.5 px-4 rounded-xl transition"
+                type="button"
+                onClick={() => setModalData(null)}
+                className="bg-[#235235] hover:bg-[#1b432a] active:scale-95 text-white text-[13px] font-medium py-1.5 px-5 rounded-xl transition cursor-pointer flex-shrink-0 ml-3"
               >
                 Tutup
               </button>
@@ -228,3 +312,4 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
     </>
   );
 };
+
