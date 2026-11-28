@@ -265,7 +265,7 @@ export const RECIPES: Recipe[] = [
     name: 'Sayur Bening',
     category: 'sayur',
     defaultServings: 2,
-    image: '/images/ayam-kecap-desktop.jpg',
+    image: '/images/dishes/sayur-bening-bayam.jpg',
     ingredients: [
       { id: 'bayam', name: 'Bayam hijau segar', amount: 1, unit: 'ikat', category: 'sayur_buah' },
       { id: 'jagung_manis', name: 'Jagung manis', amount: 1, unit: 'buah', category: 'sayur_buah' },
@@ -285,7 +285,7 @@ export const RECIPES: Recipe[] = [
     name: 'Tumis Kangkung',
     category: 'sayur',
     defaultServings: 2,
-    image: '/images/tahu-kecap-tumis-kangkung.jpg',
+    image: '/images/dishes/tumis-kangkung.jpg',
     ingredients: [
       { id: 'kangkung', name: 'Kangkung segar', amount: 1, unit: 'ikat', category: 'sayur_buah' },
       { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
