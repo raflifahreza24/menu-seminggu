@@ -39,20 +39,14 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
     const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId] : null;
 
     if (lauk && sayur) {
-      const cleanSayur = sayur.name
-        .toLowerCase()
-        .replace('sayur ', '')
-        .replace(' segar', '')
-        .replace(' jakarta', '')
-        .replace(' gurih', '');
-      dishName = `${lauk.name} & ${cleanSayur}`;
-
-      // In reference image: Ayam kecap & Sayur bening has the iconic desktop composite photo
+      // Check if reference fixed menu (Ayam kecap & sayur bening)
       if (lauk.id === 'ayam-kecap' && sayur.id === 'sayur-bening-bayam') {
+        dishName = 'Ayam kecap & sayur bening';
         imageSrc = '/images/ayam-kecap-desktop.jpg';
-      } else if (lauk.id === 'tahu-kecap' && sayur.id === 'tumis-kangkung') {
-        imageSrc = '/images/tahu-kecap-tumis-kangkung.jpg';
       } else {
+        // Custom or other combined menus: Sayur first, then Lauk
+        dishName = `${sayur.name} & ${lauk.name.toLowerCase()}`;
+
         // HIGHLIGHT SAYUR AS MAIN IMAGE
         if (sayur.image && sayur.image !== '/images/ayam-kecap-desktop.jpg') {
           imageSrc = sayur.image;

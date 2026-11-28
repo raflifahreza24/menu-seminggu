@@ -95,10 +95,22 @@ export function generatePdf(
       doc.setFont('helvetica', 'bold');
       doc.text(`Hidangan Lengkap: ${dish?.name || day.singleId}`, margin + 4, y + 11);
     } else {
-      const lauk = day.laukId ? RECIPES_BY_ID[day.laukId]?.name : '-';
-      const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId]?.name : '-';
+      const lauk = day.laukId ? RECIPES_BY_ID[day.laukId]?.name : null;
+      const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId]?.name : null;
       doc.setTextColor(textTitle);
-      doc.text(`Lauk: ${lauk}   |   Sayur: ${sayur}`, margin + 4, y + 11);
+      if (lauk && sayur) {
+        if (day.laukId === 'ayam-kecap' && day.sayurId === 'sayur-bening-bayam') {
+          doc.text('Ayam kecap & sayur bening', margin + 4, y + 11);
+        } else {
+          doc.text(`${sayur} & ${lauk.toLowerCase()}`, margin + 4, y + 11);
+        }
+      } else if (lauk) {
+        doc.text(lauk, margin + 4, y + 11);
+      } else if (sayur) {
+        doc.text(sayur, margin + 4, y + 11);
+      } else {
+        doc.text('-', margin + 4, y + 11);
+      }
     }
 
     y += cardHeight + gap;
