@@ -448,6 +448,7 @@ export const RECIPES: Recipe[] = [
     name: 'Bihun goreng sayur',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/bihun-goreng-sayur.webp',
     ingredients: [
       { id: 'bihun', name: 'Bihun beras kering', amount: 150, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
