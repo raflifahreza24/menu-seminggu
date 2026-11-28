@@ -17,14 +17,20 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
 }) => {
   let dishName = '';
   let imageSrc = '/images/ayam-kecap-desktop.jpg';
+  let sideImageSrc: string | null = null;
+  let sideName: string | null = null;
 
   if (!day.isCook) {
     dishName = 'Tidak Masak (Libur Masak / Habiskan Masakan)';
+    imageSrc = '/images/dishes/libur-masak.jpg';
   } else if (day.dishType === 'single' && day.singleId) {
     const singleRecipe = RECIPES_BY_ID[day.singleId];
     dishName = singleRecipe?.name || 'Hidangan Lengkap';
-    if (singleRecipe?.image) imageSrc = singleRecipe.image;
-    else if (day.singleId === 'nasi-goreng-telur') imageSrc = '/images/nasi-goreng-telur.jpg';
+    if (singleRecipe?.image) {
+      imageSrc = singleRecipe.image;
+    } else if (day.singleId === 'nasi-goreng-telur') {
+      imageSrc = '/images/nasi-goreng-telur.jpg';
+    }
   } else {
     const lauk = day.laukId ? RECIPES_BY_ID[day.laukId] : null;
     const sayur = day.sayurId ? RECIPES_BY_ID[day.sayurId] : null;
@@ -37,18 +43,27 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
         .replace(' jakarta', '')
         .replace(' gurih', '');
       dishName = `${lauk.name} & ${cleanSayur}`;
-      if (lauk.id === 'ayam-kecap') {
+
+      // Primary dish image
+      if (lauk.id === 'ayam-kecap' && sayur.id === 'sayur-bening-bayam') {
         imageSrc = '/images/ayam-kecap-desktop.jpg';
-      } else if (lauk.id === 'tahu-kecap') {
+      } else if (lauk.id === 'tahu-kecap' && sayur.id === 'tumis-kangkung') {
         imageSrc = '/images/tahu-kecap-tumis-kangkung.jpg';
       } else if (lauk.image) {
         imageSrc = lauk.image;
+        if (sayur.image && sayur.image !== '/images/ayam-kecap-desktop.jpg') {
+          sideImageSrc = sayur.image;
+          sideName = sayur.name;
+        }
+      } else if (sayur.image) {
+        imageSrc = sayur.image;
       }
     } else if (lauk) {
       dishName = lauk.name;
       if (lauk.image) imageSrc = lauk.image;
     } else if (sayur) {
       dishName = sayur.name;
+      if (sayur.image) imageSrc = sayur.image;
     } else {
       dishName = 'Pilih menu masakan';
     }
@@ -61,20 +76,46 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
       <div className="bg-white rounded-2xl border border-[#E6DED3] overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col w-full lg:w-[557px] lg:h-[460px]">
         {/* Photo Container */}
         {day.isCook ? (
-          <div className="w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-neutral-100 flex-shrink-0">
+          <div className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-neutral-100 flex-shrink-0 group">
             <img
               src={imageSrc}
               alt={dishName}
-              className="w-full h-full object-cover transition-transform duration-300 hover:scale-102"
+              className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-102"
             />
+            {/* Optional Side Veggie Badge thumbnail */}
+            {sideImageSrc && (
+              <div
+                className="absolute bottom-3 right-3 bg-white/95 backdrop-blur-xs p-1 rounded-xl shadow-md flex items-center gap-2 border border-[#E6DED3] max-w-[190px]"
+                title={`Pendamping: ${sideName || 'Sayur'}`}
+              >
+                <img
+                  src={sideImageSrc}
+                  alt={sideName || 'Sayur'}
+                  className="w-10 h-10 rounded-lg object-cover flex-shrink-0"
+                />
+                <div className="pr-1.5 overflow-hidden">
+                  <p className="text-[10px] text-[#5E665E] font-medium leading-tight">Sayur:</p>
+                  <p className="text-[11px] font-semibold text-[#0D2214] truncate leading-tight">
+                    {sideName}
+                  </p>
+                </div>
+              </div>
+            )}
           </div>
         ) : (
-          <div className="w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] bg-[#F7F2E9] flex flex-col items-center justify-center p-6 text-center flex-shrink-0">
-            <span className="text-4xl mb-2">🍽️</span>
-            <p className="font-serif font-semibold text-[19px] text-[#0D2214]">Hari Bebas Masak</p>
-            <p className="text-[13px] text-[#5E665E] max-w-[280px] mt-1">
-              Waktu santai makan di luar atau menghabiskan masakan sebelumnya.
-            </p>
+          <div className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-[#F7F2E9] flex flex-col items-center justify-center p-6 text-center flex-shrink-0">
+            <img
+              src="/images/dishes/libur-masak.jpg"
+              alt="Hari Bebas Masak"
+              className="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-multiply"
+            />
+            <div className="relative z-10 bg-white/90 backdrop-blur-xs px-6 py-4 rounded-2xl border border-[#E6DED3] shadow-sm flex flex-col items-center">
+              <span className="text-3xl mb-1">🍽️</span>
+              <p className="font-serif font-semibold text-[19px] text-[#0D2214]">Hari Bebas Masak</p>
+              <p className="text-[12.5px] text-[#5E665E] max-w-[260px] mt-0.5 leading-snug">
+                Waktu santai makan di luar atau menghabiskan masakan sebelumnya.
+              </p>
+            </div>
           </div>
         )}
 

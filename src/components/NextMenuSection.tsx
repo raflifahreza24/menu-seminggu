@@ -35,6 +35,7 @@ export const NextMenuSection: React.FC<NextMenuSectionProps> = ({
 
           if (!day.isCook) {
             dishName = 'Hari Bebas Masak';
+            imageSrc = '/images/dishes/libur-masak.jpg';
           } else if (day.dishType === 'single' && day.singleId) {
             const single = RECIPES_BY_ID[day.singleId];
             dishName = single?.name || 'Hidangan Lengkap';

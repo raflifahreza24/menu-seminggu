@@ -30,6 +30,7 @@ export const RECIPES: Recipe[] = [
     name: 'Telur Dadar',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/telur-dadar.jpg',
     ingredients: [
       { id: 'telur', name: 'Telur ayam', amount: 3, unit: 'butir', category: 'lauk_protein' },
       { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
@@ -50,6 +51,7 @@ export const RECIPES: Recipe[] = [
     name: 'Tempe Orek',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/tempe-orek.jpg',
     ingredients: [
       { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
       { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
@@ -96,6 +98,7 @@ export const RECIPES: Recipe[] = [
     name: 'Ayam Goreng Lengkuas',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/ayam-goreng-lengkuas.jpg',
     ingredients: [
       { id: 'ayam', name: 'Daging ayam', amount: 350, unit: 'gram', category: 'lauk_protein' },
       { id: 'lengkuas', name: 'Lengkuas parut', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
@@ -118,6 +121,7 @@ export const RECIPES: Recipe[] = [
     name: 'Tempe Mendoan',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/tempe-mendoan.jpg',
     ingredients: [
       { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
       { id: 'tepung_terigu', name: 'Tepung terigu', amount: 6, unit: 'sdm', category: 'bumbu_dapur' },
@@ -139,6 +143,7 @@ export const RECIPES: Recipe[] = [
     name: 'Telur Balado',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/telur-balado.jpg',
     ingredients: [
       { id: 'telur', name: 'Telur ayam', amount: 4, unit: 'butir', category: 'lauk_protein' },
       { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 6, unit: 'buah', category: 'bumbu_dapur' },
@@ -159,6 +164,7 @@ export const RECIPES: Recipe[] = [
     name: 'Ikan Kembung Goreng',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/ikan-kembung-goreng.jpg',
     ingredients: [
       { id: 'ikan_kembung', name: 'Ikan kembung segar', amount: 2, unit: 'ekor', category: 'lauk_protein' },
       { id: 'jeruk_nipis', name: 'Jeruk nipis', amount: 1, unit: 'buah', category: 'sayur_buah' },
@@ -179,6 +185,7 @@ export const RECIPES: Recipe[] = [
     name: 'Empal Daging',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/empal-daging.jpg',
     ingredients: [
       { id: 'daging_sapi', name: 'Daging sapi has', amount: 250, unit: 'gram', category: 'lauk_protein' },
       { id: 'gula_merah', name: 'Gula merah sisir', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
@@ -199,6 +206,7 @@ export const RECIPES: Recipe[] = [
     name: 'Perkedel Kentang',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/perkedel-kentang.jpg',
     ingredients: [
       { id: 'kentang', name: 'Kentang', amount: 3, unit: 'buah', category: 'sayur_buah' },
       { id: 'daging_sapi', name: 'Daging sapi cincang', amount: 50, unit: 'gram', category: 'lauk_protein' },
@@ -218,6 +226,7 @@ export const RECIPES: Recipe[] = [
     name: 'Tongkol Suwir Pedas',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/tongkol-suwir-pedas.jpg',
     ingredients: [
       { id: 'ikan_tongkol', name: 'Ikan tongkol pindang', amount: 200, unit: 'gram', category: 'lauk_protein' },
       { id: 'kemangi', name: 'Daun kemangi', amount: 1, unit: 'ikat', category: 'sayur_buah' },
@@ -236,6 +245,7 @@ export const RECIPES: Recipe[] = [
     name: 'Tahu & Tempe Bacem',
     category: 'lauk',
     defaultServings: 2,
+    image: '/images/dishes/tahu-tempe-bacem.jpg',
     ingredients: [
       { id: 'tahu_putih', name: 'Tahu putih', amount: 3, unit: 'kotak', category: 'lauk_protein' },
       { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
@@ -296,6 +306,7 @@ export const RECIPES: Recipe[] = [
     name: 'Tumis Buncis',
     category: 'sayur',
     defaultServings: 2,
+    image: '/images/dishes/tumis-buncis.jpg',
     ingredients: [
       { id: 'buncis', name: 'Buncis muda', amount: 150, unit: 'gram', category: 'sayur_buah' },
       { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
@@ -315,6 +326,7 @@ export const RECIPES: Recipe[] = [
     name: 'Sayur Sop',
     category: 'sayur',
     defaultServings: 2,
+    image: '/images/dishes/sayur-sop.jpg',
     ingredients: [
       { id: 'wortel', name: 'Wortel', amount: 2, unit: 'buah', category: 'sayur_buah' },
       { id: 'kentang', name: 'Kentang', amount: 1, unit: 'buah', category: 'sayur_buah' },
@@ -336,6 +348,7 @@ export const RECIPES: Recipe[] = [
     name: 'Sayur Asem',
     category: 'sayur',
     defaultServings: 2,
+    image: '/images/dishes/sayur-asem.jpg',
     ingredients: [
       { id: 'labu_siam', name: 'Labu siam', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
       { id: 'jagung_manis', name: 'Jagung manis', amount: 1, unit: 'buah', category: 'sayur_buah' },
@@ -354,6 +367,7 @@ export const RECIPES: Recipe[] = [
     name: 'Capcay',
     category: 'sayur',
     defaultServings: 2,
+    image: '/images/dishes/capcay-kuah.jpg',
     ingredients: [
       { id: 'wortel', name: 'Wortel', amount: 2, unit: 'buah', category: 'sayur_buah' },
       { id: 'kembang_kol', name: 'Kembang kol', amount: 80, unit: 'gram', category: 'sayur_buah' },
@@ -373,6 +387,7 @@ export const RECIPES: Recipe[] = [
     name: 'Sayur Lodeh',
     category: 'sayur',
     defaultServings: 2,
+    image: '/images/dishes/lodeh-labu-siam.jpg',
     ingredients: [
       { id: 'labu_siam', name: 'Labu siam', amount: 1, unit: 'buah', category: 'sayur_buah' },
       { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
@@ -390,6 +405,7 @@ export const RECIPES: Recipe[] = [
     name: 'Oseng Tauge Tahu',
     category: 'sayur',
     defaultServings: 2,
+    image: '/images/dishes/oseng-tauge-tahu.jpg',
     ingredients: [
       { id: 'tauge', name: 'Tauge panjang segar', amount: 150, unit: 'gram', category: 'sayur_buah' },
       { id: 'tahu_putih', name: 'Tahu putih', amount: 2, unit: 'kotak', category: 'lauk_protein' },
@@ -409,6 +425,7 @@ export const RECIPES: Recipe[] = [
     name: 'Soto ayam',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/soto-ayam.jpg',
     ingredients: [
       { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
       { id: 'kol', name: 'Kol iris halus', amount: 80, unit: 'gram', category: 'sayur_buah' },
@@ -431,6 +448,7 @@ export const RECIPES: Recipe[] = [
     name: 'Bihun goreng sayur',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/bihun-goreng-sayur.jpg',
     ingredients: [
       { id: 'bihun', name: 'Bihun beras kering', amount: 150, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
@@ -470,6 +488,7 @@ export const RECIPES: Recipe[] = [
     name: 'Mie goreng jawa',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/mie-goreng-jawa.jpg',
     ingredients: [
       { id: 'mie_telur', name: 'Mie telur', amount: 200, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'kol', name: 'Kol iris', amount: 80, unit: 'gram', category: 'sayur_buah' },
@@ -488,6 +507,7 @@ export const RECIPES: Recipe[] = [
     name: 'Nasi gila',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/nasi-gila.jpg',
     ingredients: [
       { id: 'beras', name: 'Beras / nasi putih pulen', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'sosis_sapi', name: 'Sosis sapi', amount: 3, unit: 'buah', category: 'lauk_protein' },
@@ -506,6 +526,7 @@ export const RECIPES: Recipe[] = [
     name: 'Kwetiau kuah telur',
     category: 'lengkap',
     defaultServings: 2,
+    image: '/images/dishes/kwetiau-kuah-telur.jpg',
     ingredients: [
       { id: 'kwetiau', name: 'Kwetiau basah', amount: 250, unit: 'gram', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
