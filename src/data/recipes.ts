@@ -7,7 +7,7 @@ export const RECIPES: Recipe[] = [
     name: 'Ayam Kecap',
     category: 'lauk',
     defaultServings: 2,
-    image: '/images/ayam-kecap-desktop.jpg',
+    image: '/images/dishes/ayam-kecap.jpg',
     ingredients: [
       { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
       { id: 'kecap_manis', name: 'Kecap manis', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
@@ -75,7 +75,7 @@ export const RECIPES: Recipe[] = [
     name: 'Tahu Kecap',
     category: 'lauk',
     defaultServings: 2,
-    image: '/images/tahu-kecap-tumis-kangkung.jpg',
+    image: '/images/dishes/tahu-kecap.jpg',
     ingredients: [
       { id: 'tahu_putih', name: 'Tahu putih', amount: 4, unit: 'kotak', category: 'lauk_protein' },
       { id: 'kecap_manis', name: 'Kecap manis', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' },
