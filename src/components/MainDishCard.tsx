@@ -113,7 +113,7 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
   return (
     <>
       <div className="px-4 lg:px-0 mb-5 lg:mb-0">
-        <div className="bg-white rounded-2xl border border-[#E6DED3] overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col w-full lg:w-[557px] lg:h-[460px]">
+        <div className="bg-white rounded-2xl border border-[#E6DED3] overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col w-full lg:w-[557px] lg:min-h-[460px] lg:h-auto">
           {/* Photo Container */}
           {day.isCook ? (
             <div
@@ -206,7 +206,7 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
               role="button"
               tabIndex={0}
               aria-label={`Perbesar foto ${dishName}`}
-              className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[330px] overflow-hidden bg-[#F7F2E9] flex flex-col items-center justify-center p-6 text-center flex-shrink-0 cursor-pointer group"
+              className="relative w-full aspect-[2/1] lg:aspect-auto lg:h-[300px] overflow-hidden bg-[#F7F2E9] flex flex-col items-center justify-center p-6 text-center flex-shrink-0 cursor-pointer group"
             >
               <img
                 src="/images/dishes/libur-masak.jpg"
@@ -224,7 +224,7 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
           )}
 
           {/* Content Details */}
-          <div className="p-4 pt-3.5 pb-4 lg:px-5 lg:py-3.5 flex-1 flex flex-col justify-between">
+          <div className="p-4 pt-3.5 pb-4 lg:px-5 lg:pt-3.5 lg:pb-5 flex-1 flex flex-col justify-between gap-3">
             <div>
               {/* Terracotta Tag */}
               <div className="lg:hidden inline-block bg-[#B95D43] text-white text-[11px] font-sans font-medium px-2.5 py-0.5 rounded-full mb-1.5">
@@ -245,16 +245,16 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
               <button
                 onClick={onViewRecipe}
                 disabled={!day.isCook}
-                className="w-full lg:w-auto bg-[#235235] hover:bg-[#1b432a] active:scale-95 disabled:opacity-50 text-white font-sans font-medium text-[13.5px] lg:text-[14px] py-2 px-6 rounded-xl transition shadow-sm text-center cursor-pointer"
+                className="w-full lg:w-auto bg-[#235235] hover:bg-[#1b432a] active:scale-95 disabled:opacity-50 text-white font-sans font-medium text-[13px] lg:text-[14px] py-2 px-5 rounded-xl transition shadow-sm text-center cursor-pointer"
               >
                 Lihat resep
               </button>
 
               <button
                 onClick={onChangeDish}
-                className="w-full lg:w-auto bg-white hover:bg-[#FAF5ED] active:scale-95 border border-[#235235] text-[#0D2214] font-sans font-medium text-[13.5px] lg:text-[14px] py-2 px-6 rounded-xl transition text-center cursor-pointer"
+                className="w-full lg:w-auto bg-white hover:bg-[#FAF5ED] active:scale-95 border border-[#235235] text-[#0D2214] font-sans font-medium text-[12px] sm:text-[13px] lg:text-[14px] py-2 px-3 sm:px-5 rounded-xl transition text-center cursor-pointer whitespace-nowrap"
               >
-                Ganti lauk
+                Ganti sayur dan lauk
               </button>
             </div>
           </div>
