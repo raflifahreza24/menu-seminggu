@@ -540,10 +540,25 @@ export const RECIPES: Recipe[] = [
   }
 ];
 
-export const RECIPES_BY_ID = RECIPES.reduce<Record<string, Recipe>>((acc, r) => {
+import { getCustomRecipeById } from '../utils/customRecipeStorage';
+
+const BASE_RECIPES_BY_ID = RECIPES.reduce<Record<string, Recipe>>((acc, r) => {
   acc[r.id] = r;
   return acc;
 }, {});
+
+export const RECIPES_BY_ID: Record<string, Recipe> = new Proxy(BASE_RECIPES_BY_ID, {
+  get(target, prop: string) {
+    if (typeof prop === 'string' && prop in target) {
+      return target[prop];
+    }
+    if (typeof prop === 'string') {
+      const custom = getCustomRecipeById(prop);
+      if (custom) return custom;
+    }
+    return target[prop as keyof typeof target];
+  }
+});
 
 export const LAUK_RECIPES = RECIPES.filter(r => r.category === 'lauk');
 export const SAYUR_RECIPES = RECIPES.filter(r => r.category === 'sayur');

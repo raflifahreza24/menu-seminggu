@@ -20,6 +20,7 @@ export interface Recipe {
   steps: string[];
   image?: string;
   description?: string;
+  isCustom?: boolean;
 }
 
 export interface PlanDay {
