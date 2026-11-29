@@ -1,8 +1,8 @@
 import type { PlanDay, WeeklyPlan } from '../types';
 import { LAUK_RECIPES, SAYUR_RECIPES, LENGKAP_RECIPES } from '../data/recipes';
 
-const DAY_NAMES = ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab'];
-const MONTH_NAMES = [
+export const DAY_NAMES = ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab'];
+export const MONTH_NAMES = [
   'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
   'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
 ];
@@ -24,6 +24,73 @@ export function toDateString(d: Date): string {
   const m = String(d.getMonth() + 1).padStart(2, '0');
   const day = String(d.getDate()).padStart(2, '0');
   return `${y}-${m}-${day}`;
+}
+
+/**
+ * Returns Monday (Senin) of the current week for a given reference date (defaults to today).
+ * In Indonesian/ISO week convention, a week starts on Monday and ends on Sunday.
+ */
+export function getMondayOfCurrentWeek(referenceDate = new Date()): Date {
+  const d = new Date(referenceDate);
+  const day = d.getDay(); // 0: Minggu, 1: Senin, ..., 6: Sabtu
+  const diff = d.getDate() - day + (day === 0 ? -6 : 1);
+  const monday = new Date(d.setDate(diff));
+  monday.setHours(0, 0, 0, 0);
+  return monday;
+}
+
+/**
+ * Creates a real weekly plan automatically synchronized to the real current week (Senin s/d Minggu).
+ */
+export function createRealWeeklyPlan(referenceDate = new Date(), defaultServings = 2): WeeklyPlan {
+  const monday = getMondayOfCurrentWeek(referenceDate);
+  const startDateStr = toDateString(monday);
+
+  const defaultDishes = [
+    { isCook: true, dishType: 'combo' as const, laukId: 'telur-dadar', sayurId: 'tumis-buncis' },
+    { isCook: true, dishType: 'single' as const, singleId: 'soto-ayam' },
+    { isCook: true, dishType: 'combo' as const, laukId: 'tempe-orek', sayurId: 'sayur-sop' },
+    { isCook: true, dishType: 'single' as const, singleId: 'bihun-goreng-sayur' },
+    { isCook: true, dishType: 'combo' as const, laukId: 'ayam-kecap', sayurId: 'sayur-bening-bayam' },
+    { isCook: true, dishType: 'single' as const, singleId: 'nasi-goreng-telur' },
+    { isCook: true, dishType: 'combo' as const, laukId: 'tahu-kecap', sayurId: 'tumis-kangkung' },
+  ];
+
+  const days: PlanDay[] = [];
+  for (let i = 0; i < 7; i++) {
+    const cur = new Date(monday);
+    cur.setDate(monday.getDate() + i);
+
+    const dayName = DAY_NAMES[cur.getDay()];
+    const dateStr = toDateString(cur);
+    const dish = defaultDishes[i];
+
+    days.push({
+      date: dateStr,
+      dayName,
+      dayNumber: cur.getDate(),
+      fullDateLabel: formatDateLabel(cur),
+      servings: defaultServings,
+      ...dish
+    });
+  }
+
+  const end = new Date(monday);
+  end.setDate(monday.getDate() + 6);
+
+  const todayStr = toDateString(new Date());
+  let selectedIndex = days.findIndex(d => d.date === todayStr);
+  if (selectedIndex === -1) selectedIndex = 0;
+
+  return {
+    id: `plan-${startDateStr}`,
+    startDate: startDateStr,
+    endDate: toDateString(end),
+    periodLabel: formatPeriodLabel(monday, end),
+    defaultServings,
+    days,
+    selectedDayIndex: selectedIndex
+  };
 }
 
 /**

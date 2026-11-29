@@ -28,8 +28,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
 }) => {
   const selectedDay = plan.days[plan.selectedDayIndex] || plan.days[0];
 
-  const isDemoPlan = plan.startDate === '2026-11-23';
-  const todayDateStr = isDemoPlan ? '2026-11-27' : toDateString(new Date());
+  const todayDateStr = toDateString(new Date());
   const isToday = selectedDay.date === todayDateStr;
 
   return (
