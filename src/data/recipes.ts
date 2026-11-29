@@ -387,7 +387,7 @@ export const RECIPES: Recipe[] = [
     name: 'Sayur Lodeh',
     category: 'sayur',
     defaultServings: 2,
-    image: '/images/dishes/lodeh-labu-siam.jpg',
+    image: '/images/dishes/sayur-lodeh.webp',
     ingredients: [
       { id: 'labu_siam', name: 'Labu siam', amount: 1, unit: 'buah', category: 'sayur_buah' },
       { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
