@@ -28,7 +28,7 @@ const CATEGORY_PRESETS: Record<DishCategory, { label: string; image: string }[]>
     { label: 'Ikan', image: '/images/dishes/ikan-kembung-goreng.jpg' },
   ],
   sayur: [
-    { label: 'Sayur Sop / Kuah', image: '/images/dishes/sayur-sop.jpg' },
+    { label: 'Sayur Sop / Kuah', image: '/images/dishes/sayur-sop.jpg?v=2' },
     { label: 'Sayur Bening', image: '/images/dishes/sayur-bening-bayam.jpg?v=2' },
     { label: 'Tumisan', image: '/images/dishes/tumis-kangkung.jpg?v=2' },
     { label: 'Sayur Lodeh / Santan', image: '/images/dishes/sayur-lodeh.webp' },

@@ -332,7 +332,7 @@ export const RECIPES: Recipe[] = [
     name: 'Sayur Sop',
     category: 'sayur',
     defaultServings: 1,
-    image: '/images/dishes/sayur-sop.jpg',
+    image: '/images/dishes/sayur-sop.jpg?v=2',
     ingredients: [
       { id: 'kentang', name: 'Kentang (±60 g, kupas & potong dadu 1,5 cm)', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
       { id: 'wortel', name: 'Wortel (±40 g, iris ½ cm)', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
