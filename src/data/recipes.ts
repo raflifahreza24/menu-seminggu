@@ -358,19 +358,26 @@ export const RECIPES: Recipe[] = [
     id: 'sayur-asem',
     name: 'Sayur Asem',
     category: 'sayur',
-    defaultServings: 2,
-    image: '/images/dishes/sayur-asem.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/sayur-asem.jpg?v=2',
     ingredients: [
-      { id: 'labu_siam', name: 'Labu siam', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
-      { id: 'jagung_manis', name: 'Jagung manis', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'kacang_panjang', name: 'Kacang panjang', amount: 4, unit: 'lonjor', category: 'sayur_buah' },
-      { id: 'asam_jawa', name: 'Asam jawa', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'daun_salam', name: 'Daun salam', amount: 2, unit: 'lembar', category: 'bumbu_dapur' }
+      { id: 'jagung_manis', name: 'Jagung manis (potong 2–3 bagian)', amount: 1 / 3, unit: 'tongkol', category: 'sayur_buah' },
+      { id: 'labu_siam', name: 'Labu siam (kupas & potong dadu 1,5 cm)', amount: 50, unit: 'gram', category: 'sayur_buah' },
+      { id: 'kacang_panjang', name: 'Kacang panjang (potong 3–4 cm)', amount: 2, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (iris tipis)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'lengkuas', name: 'Lengkuas (memarkan)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'asam_jawa', name: 'Asam jawa (larutkan dengan 1 sdm air hangat & saring)', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'gula_merah', name: 'Gula merah (sisir halus)', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air untuk kuah', amount: 350, unit: 'ml', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Didihkan air bersama bumbu halus, daun salam, dan lengkuas.',
-      'Masukkan jagung manis, labu siam, kacang panjang, dan air asam jawa.',
-      'Beri garam dan gula hingga rasa asam segar seimbang.'
+      'Siapkan sayuran dan asam jawa. Cuci jagung, labu siam, dan kacang panjang, lalu potong sesuai ukuran pada tabel. Remas asam jawa dalam air hangat, lalu saring agar biji dan seratnya terpisah dari larutan.',
+      'Rebus jagung bersama bumbu. Didihkan 350 ml air dalam panci kecil. Masukkan jagung, bawang merah, bawang putih, daun salam, dan lengkuas. Rebus dengan api sedang selama 5–7 menit hingga kuah harum dan jagung mulai empuk.',
+      'Tambahkan labu siam, lalu kacang panjang. Masukkan labu siam dan masak sekitar 4 menit. Tambahkan kacang panjang, garam, dan gula merah. Masak lagi selama 3–4 menit hingga labu siam mudah ditusuk garpu dan kacang panjang masih sedikit renyah.',
+      'Atur rasa asam dan sajikan. Tuang separuh larutan asam jawa, aduk, lalu cicipi kuah. Tambahkan sisanya sedikit demi sedikit sampai rasa asamnya pas. Biarkan kuah mendidih perlahan sekitar 1 menit, lalu angkat dan sajikan hangat.'
     ]
   },
   {
