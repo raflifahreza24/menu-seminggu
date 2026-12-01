@@ -265,7 +265,7 @@ export const RECIPES: Recipe[] = [
     name: 'Sayur Bening',
     category: 'sayur',
     defaultServings: 1,
-    image: '/images/dishes/sayur-bening-bayam.jpg',
+    image: '/images/dishes/sayur-bening-bayam.webp',
     ingredients: [
       { id: 'bayam', name: 'Bayam (ambil daun dan batang mudanya)', amount: 50, unit: 'gram', category: 'sayur_buah' },
       { id: 'jagung_manis', name: 'Jagung manis (pipil bijinya)', amount: 1 / 3, unit: 'tongkol', category: 'sayur_buah' },

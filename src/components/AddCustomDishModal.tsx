@@ -29,7 +29,7 @@ const CATEGORY_PRESETS: Record<DishCategory, { label: string; image: string }[]>
   ],
   sayur: [
     { label: 'Sayur Sop / Kuah', image: '/images/dishes/sayur-sop.jpg' },
-    { label: 'Sayur Bening', image: '/images/dishes/sayur-bening-bayam.jpg' },
+    { label: 'Sayur Bening', image: '/images/dishes/sayur-bening-bayam.webp' },
     { label: 'Tumisan', image: '/images/dishes/tumis-kangkung.jpg' },
     { label: 'Sayur Lodeh / Santan', image: '/images/dishes/sayur-lodeh.webp' },
   ],
