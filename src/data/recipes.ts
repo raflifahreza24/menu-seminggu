@@ -264,20 +264,22 @@ export const RECIPES: Recipe[] = [
     id: 'sayur-bening-bayam',
     name: 'Sayur Bening',
     category: 'sayur',
-    defaultServings: 2,
+    defaultServings: 1,
     image: '/images/dishes/sayur-bening-bayam.jpg',
     ingredients: [
-      { id: 'bayam', name: 'Bayam hijau segar', amount: 1, unit: 'ikat', category: 'sayur_buah' },
-      { id: 'jagung_manis', name: 'Jagung manis', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'temu_kunci', name: 'Temu kunci memar', amount: 1, unit: 'ruas', category: 'bumbu_dapur' },
-      { id: 'garam', name: 'Garam & gula pasir', amount: 1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
+      { id: 'bayam', name: 'Bayam (ambil daun dan batang mudanya)', amount: 50, unit: 'gram', category: 'sayur_buah' },
+      { id: 'jagung_manis', name: 'Jagung manis (pipil bijinya)', amount: 1 / 3, unit: 'tongkol', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 1.5, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'temu_kunci', name: 'Temu kunci (memarkan, opsional)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 300, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Didihkan air, masukkan jagung manis, bawang merah, bawang putih, dan temu kunci.',
-      'Setelah jagung empuk manis, masukkan bayam, garam, dan gula.',
-      'Masak 1-2 menit saja agar bayam tetap segar.'
+      'Siapkan sayuran. Cuci bayam dan jagung, lalu tiriskan. Jika batang muda bayam cukup panjang, potong sekitar 3 cm dan pisahkan dari daunnya.',
+      'Rebus bumbu. Didihkan air dalam panci kecil. Masukkan bawang merah dan temu kunci jika digunakan. Rebus selama 2 menit hingga tercium aromanya.',
+      'Masak jagung terlebih dahulu. Masukkan jagung pipil dan garam. Rebus dengan api sedang selama 4–6 menit hingga jagung empuk saat digigit. Cicipi kuah dan sesuaikan garam.',
+      'Masukkan bayam terakhir. Masukkan batang muda lebih dahulu dan masak sekitar 30 detik. Tambahkan daun, lalu tekan perlahan agar terendam. Begitu daun layu dan masih hijau segar, sekitar 30–60 detik, matikan api.',
+      'Sajikan. Langsung tuang sayur beserta kuahnya ke mangkuk agar bayam tidak terus melunak di panci.'
     ]
   },
   {
