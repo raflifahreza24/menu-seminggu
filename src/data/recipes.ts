@@ -309,20 +309,22 @@ export const RECIPES: Recipe[] = [
     id: 'tumis-buncis',
     name: 'Tumis Buncis',
     category: 'sayur',
-    defaultServings: 2,
-    image: '/images/dishes/tumis-buncis.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/tumis-buncis.jpg?v=2',
     ingredients: [
-      { id: 'buncis', name: 'Buncis muda', amount: 150, unit: 'gram', category: 'sayur_buah' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'saus_tiram', name: 'Saus tiram', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'buncis', name: 'Buncis segar', amount: 100, unit: 'gram', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting (iris serong, opsional)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air (30 ml)', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Iris serong buncis muda.',
-      'Tumis bawang merah, bawang putih, dan cabai merah hingga harum.',
-      'Masukkan buncis dan saus tiram dengan sedikit air, oseng cepat hingga renyah.'
+      'Siapkan buncis. Cuci dan tiriskan buncis. Potong kedua ujungnya, lalu tarik serat di sepanjang sisinya jika ada. Iris serong selebar sekitar ½–1 cm.',
+      'Tumis bumbu. Panaskan minyak di wajan kecil dengan api sedang. Tumis bawang merah hingga mulai layu. Tambahkan bawang putih dan cabai jika suka, lalu aduk sampai harum.',
+      'Masukkan buncis. Aduk buncis bersama bumbu selama sekitar 1 menit. Tambahkan air dan garam, lalu tutup wajan selama 2 menit agar uap membantu mematangkan buncis.',
+      'Cek kematangan dan sajikan. Buka tutup wajan dan aduk selama 1–2 menit hingga air hampir habis. Cicipi satu irisan. Jika masih keras, tambahkan 1 sendok makan air dan masak sebentar lagi. Begitu buncis empuk dan masih sedikit renyah, sesuaikan garam lalu pindahkan ke piring.'
     ]
   },
   {
