@@ -286,21 +286,23 @@ export const RECIPES: Recipe[] = [
     id: 'tumis-kangkung',
     name: 'Tumis Kangkung',
     category: 'sayur',
-    defaultServings: 2,
-    image: '/images/dishes/tumis-kangkung.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/tumis-kangkung.jpg?v=2',
     ingredients: [
-      { id: 'kangkung', name: 'Kangkung segar', amount: 1, unit: 'ikat', category: 'sayur_buah' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'saus_tiram', name: 'Saus tiram', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'tomat', name: 'Tomat merah', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'kangkung', name: 'Kangkung (setelah disiangi)', amount: 100, unit: 'gram', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting (iris serong, opsional)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Tumis irisan bawang dan cabai merah hingga wangi.',
-      'Gunakan api besar, masukkan kangkung dan saus tiram.',
-      'Aduk cepat hingga layu renyah.'
+      'Siapkan kangkung. Buang pangkal batang yang keras. Potong batang muda sepanjang 4–5 cm dan pisahkan dari pucuk berdaun. Cuci bersih di bawah air mengalir, lalu tiriskan agar tumisan tidak terlalu berair.',
+      'Tumis bumbu. Panaskan minyak dengan api sedang. Tumis bawang merah hingga mulai layu, lalu masukkan bawang putih dan cabai jika suka. Aduk hingga harum.',
+      'Masak batang lebih dahulu. Besarkan api sedikit. Masukkan batang kangkung dan aduk selama 30–60 detik hingga warnanya berubah hijau cerah.',
+      'Masukkan daun dan bumbui. Tambahkan pucuk berdaun dan garam. Tuang 1 sendok makan air di tepi wajan, lalu aduk balik selama 1–2 menit hingga daun layu merata dan batang masih sedikit renyah.',
+      'Cicipi dan sajikan. Sesuaikan garam, lalu segera pindahkan tumis kangkung ke piring agar tidak terus melunak di wajan.'
     ]
   },
   {
