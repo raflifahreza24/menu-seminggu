@@ -331,22 +331,27 @@ export const RECIPES: Recipe[] = [
     id: 'sayur-sop',
     name: 'Sayur Sop',
     category: 'sayur',
-    defaultServings: 2,
+    defaultServings: 1,
     image: '/images/dishes/sayur-sop.jpg',
     ingredients: [
-      { id: 'wortel', name: 'Wortel', amount: 2, unit: 'buah', category: 'sayur_buah' },
-      { id: 'kentang', name: 'Kentang', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'kol', name: 'Kol / kubis', amount: 100, unit: 'gram', category: 'sayur_buah' },
-      { id: 'buncis', name: 'Buncis', amount: 50, unit: 'gram', category: 'sayur_buah' },
-      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'daun_seledri', name: 'Daun seledri', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'bawang_putih', name: 'Bawang putih tumis', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'merica', name: 'Merica bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' }
+      { id: 'kentang', name: 'Kentang (±60 g, kupas & potong dadu 1,5 cm)', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
+      { id: 'wortel', name: 'Wortel (±40 g, iris ½ cm)', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
+      { id: 'buncis', name: 'Buncis (±20 g, potong 2–3 cm)', amount: 3, unit: 'batang', category: 'sayur_buah' },
+      { id: 'kol', name: 'Kol (±20 g, potong 2–3 cm)', amount: 1, unit: 'lembar', category: 'sayur_buah' },
+      { id: 'daun_bawang', name: 'Daun bawang (iris tipis)', amount: 0.5, unit: 'batang', category: 'sayur_buah' },
+      { id: 'daun_seledri', name: 'Seledri (iris kasar)', amount: 1, unit: 'tangkai', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih (memarkan & cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 300, unit: 'ml', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Didihkan air/kaldu, masukkan kentang dan wortel hingga setengah matang.',
-      'Masukkan tumisan bawang putih dan merica.',
-      'Tambahkan buncis, kol, dan daun bawang seledri.'
+      'Siapkan sayuran. Cuci semua sayuran. Kupas dan potong sesuai ukuran pada tabel agar waktu matangnya mudah diatur.',
+      'Buat kuah sop. Panaskan minyak dalam panci kecil dengan api sedang. Tumis bawang putih sekitar 30 detik hingga harum dan mulai keemasan. Tuang air, tambahkan merica dan garam, lalu didihkan.',
+      'Rebus kentang dan wortel. Masukkan kentang dan wortel terlebih dahulu. Kecilkan api agar kuah mendidih perlahan. Masak sekitar 7–9 menit, hingga garpu bisa menusuk kentang tetapi bagian tengahnya masih sedikit keras.',
+      'Masukkan buncis dan kol. Tambahkan buncis dan masak selama 2 menit. Masukkan kol, lalu masak lagi selama 1–2 menit hingga kol mulai layu dan kentang empuk sampai ke tengah.',
+      'Tambahkan daun bawang dan seledri. Aduk sebentar, cicipi kuah, dan sesuaikan garam. Matikan api dan sajikan hangat agar aroma seledrinya tetap terasa.'
     ]
   },
   {
