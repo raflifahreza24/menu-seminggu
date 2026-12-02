@@ -385,7 +385,7 @@ export const RECIPES: Recipe[] = [
     name: 'Capcay',
     category: 'sayur',
     defaultServings: 1,
-    image: '/images/dishes/capcay-kuah.jpg?v=2',
+    image: '/images/dishes/capcay-kuah.jpg?v=3',
     ingredients: [
       { id: 'wortel', name: 'Wortel (±30 g, iris serong 2–3 mm)', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
       { id: 'kembang_kol', name: 'Kembang kol (potong kuntum kecil)', amount: 50, unit: 'gram', category: 'sayur_buah' },
