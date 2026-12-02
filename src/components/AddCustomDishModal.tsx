@@ -35,7 +35,7 @@ const CATEGORY_PRESETS: Record<DishCategory, { label: string; image: string }[]>
   ],
   lengkap: [
     { label: 'Nasi Goreng', image: '/images/dishes/nasi-goreng-telur.webp' },
-    { label: 'Soto / Kuah Komplit', image: '/images/dishes/soto-ayam.webp' },
+    { label: 'Soto / Kuah Komplit', image: '/images/dishes/soto-ayam.jpg?v=2' },
     { label: 'Mie / Kwetiau', image: '/images/dishes/kwetiau-kuah-telur.webp' },
     { label: 'Olahan Nasi Campur', image: '/images/dishes/nasi-gila.webp' },
   ]

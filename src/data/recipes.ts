@@ -513,23 +513,33 @@ export const RECIPES: Recipe[] = [
     id: 'soto-ayam',
     name: 'Soto ayam',
     category: 'lengkap',
-    defaultServings: 2,
-    image: '/images/dishes/soto-ayam.webp',
+    defaultServings: 1,
+    image: '/images/dishes/soto-ayam.jpg?v=2',
     ingredients: [
-      { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
-      { id: 'kol', name: 'Kol iris halus', amount: 80, unit: 'gram', category: 'sayur_buah' },
-      { id: 'tauge', name: 'Tauge pendek', amount: 60, unit: 'gram', category: 'sayur_buah' },
-      { id: 'telur', name: 'Telur ayam rebus', amount: 2, unit: 'butir', category: 'lauk_protein' },
-      { id: 'jeruk_nipis', name: 'Jeruk nipis', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'kunyit', name: 'Kunyit segar', amount: 1, unit: 'ruas', category: 'bumbu_dapur' }
+      { id: 'ayam', name: 'Paha ayam bertulang (±150 g)', amount: 1, unit: 'potong', category: 'lauk_protein' },
+      { id: 'air', name: 'Air', amount: 450, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'bihun', name: 'Bihun kering', amount: 20, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'kol', name: 'Kol (iris tipis)', amount: 1, unit: 'lembar', category: 'sayur_buah' },
+      { id: 'serai', name: 'Serai kecil (memarkan)', amount: 1, unit: 'batang', category: 'bumbu_dapur' },
+      { id: 'daun_jeruk', name: 'Daun jeruk (sobek sedikit)', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak untuk menumis', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang (iris tipis)', amount: 0.5, unit: 'batang', category: 'sayur_buah' },
+      { id: 'jeruk_nipis', name: 'Jeruk nipis (pelengkap, opsional)', amount: 1, unit: 'iris', category: 'sayur_buah' },
+      { id: 'bawang_goreng', name: 'Bawang goreng (pelengkap, opsional)', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah (bumbu halus)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (bumbu halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'kunyit', name: 'Kunyit segar / ¼ sdt kunyit bubuk (bumbu halus)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'jahe', name: 'Jahe (bumbu halus)', amount: 0.5, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk (bumbu halus)', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput, bumbu halus)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Rebus ayam hingga empuk, suwir-suwir dagingnya.',
-      'Tumis bumbu halus kuning bersama serai dan daun jeruk sampai harum.',
-      'Masukkan tumisan bumbu ke dalam kuah kaldu.',
-      'Tata kol, tauge, suwiran ayam, telur, siram kuah panas.'
+      'Buat kaldu ayam. Masukkan ayam dan 450 ml air ke dalam panci kecil. Panaskan hingga mendidih perlahan, lalu kecilkan api. Angkat busa yang muncul agar kuah lebih jernih.',
+      'Tumis bumbu. Sambil menunggu ayam matang, haluskan semua bahan bumbu halus. Panaskan minyak di wajan kecil, lalu tumis bumbu bersama serai dan daun jeruk selama 3–4 menit hingga harum dan aroma kunyit mentah hilang.',
+      'Masak kuah soto. Masukkan tumisan bumbu dan garam ke dalam kaldu. Aduk, lalu masak dengan api kecil hingga ayam matang dan empuk, sekitar 25–30 menit sejak air mulai mendidih. Angkat ayam, biarkan agak dingin, lalu pisahkan daging dari tulang dan suwir.',
+      'Siapkan bihun dan kol. Seduh bihun sesuai petunjuk kemasan, lalu tiriskan. Masukkan irisan kol ke dalam kuah panas dan masak sekitar 1 menit agar sedikit layu. Cicipi kuah dan sesuaikan garamnya.',
+      'Sajikan. Tata bihun dan suwiran ayam dalam mangkuk. Tuangkan kuah panas beserta kol, lalu taburi daun bawang. Tambahkan bawang goreng dan perasan jeruk nipis sesaat sebelum disantap.'
     ]
   },
   {
