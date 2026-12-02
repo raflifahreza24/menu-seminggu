@@ -599,19 +599,30 @@ export const RECIPES: Recipe[] = [
     id: 'mie-goreng-jawa',
     name: 'Mie goreng jawa',
     category: 'lengkap',
-    defaultServings: 2,
-    image: '/images/dishes/mie-goreng-jawa.webp',
+    defaultServings: 1,
+    image: '/images/dishes/mie-goreng-jawa.jpg?v=2',
     ingredients: [
-      { id: 'mie_telur', name: 'Mie telur', amount: 200, unit: 'gram', category: 'bumbu_dapur' },
-      { id: 'kol', name: 'Kol iris', amount: 80, unit: 'gram', category: 'sayur_buah' },
-      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
-      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
-      { id: 'kecap_manis', name: 'Kecap manis', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'mie_telur', name: 'Mie telur kering', amount: 75, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
+      { id: 'kol', name: 'Kol (±25 g, iris tipis)', amount: 1, unit: 'lembar', category: 'sayur_buah' },
+      { id: 'sawi_hijau', name: 'Sawi hijau (±30 g, potong 3 cm, pisahkan batang & daun)', amount: 2, unit: 'batang', category: 'sayur_buah' },
+      { id: 'daun_bawang', name: 'Daun bawang (iris tipis)', amount: 0.5, unit: 'batang', category: 'sayur_buah' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'kecap_asin', name: 'Kecap asin', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (bumbu halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah (bumbu halus)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'kemiri', name: 'Kemiri sangrai (bumbu halus)', amount: 1, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput, bumbu halus)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'cabai_rawit', name: 'Cabai rawit (bumbu halus, jika suka pedas)', amount: 1, unit: 'buah', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Rebus mie telur hingga kenyal al dente, tiriskan.',
-      'Tumis bumbu halus kemiri dan bawang putih, masukkan telur dan sayuran.',
-      'Masukkan mie dan kecap manis, masak hingga bumbu meresap.'
+      'Rebus mie. Masak mie telur sekitar 1 menit lebih singkat dari petunjuk kemasan. Tiriskan saat mie sudah lentur tetapi masih sedikit kenyal. Mie akan matang kembali saat ditumis.',
+      'Tumis bumbu. Ulek semua bahan bumbu halus. Panaskan minyak dengan api sedang, lalu tumis bumbu selama 2–3 menit hingga harum dan bawang matang.',
+      'Masak telur dan sayuran. Geser bumbu ke sisi wajan. Pecahkan telur di sisi yang kosong, lalu orak-arik hingga menggumpal. Masukkan batang sawi dan kol, lalu tumis sekitar 1 menit.',
+      'Masukkan mie dan kecap. Campur kecap manis, kecap asin, dan air. Masukkan mie serta daun sawi ke wajan, lalu tuang campuran kecap. Aduk sambil mengangkat dan membalik mie selama 1–2 menit hingga warnanya merata, daun sawi layu, dan cairan terserap.',
+      'Sajikan. Masukkan daun bawang, aduk sebentar, lalu cicipi. Angkat saat mie masih lembap dan sajikan hangat.'
     ]
   },
   {
