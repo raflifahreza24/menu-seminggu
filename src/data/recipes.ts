@@ -546,20 +546,27 @@ export const RECIPES: Recipe[] = [
     id: 'bihun-goreng-sayur',
     name: 'Bihun goreng sayur',
     category: 'lengkap',
-    defaultServings: 2,
-    image: '/images/dishes/bihun-goreng-sayur.webp',
+    defaultServings: 1,
+    image: '/images/dishes/bihun-goreng-sayur.jpg?v=2',
     ingredients: [
-      { id: 'bihun', name: 'Bihun beras kering', amount: 150, unit: 'gram', category: 'bumbu_dapur' },
-      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
-      { id: 'kol', name: 'Kol / kubis', amount: 80, unit: 'gram', category: 'sayur_buah' },
-      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
-      { id: 'wortel', name: 'Wortel iris korek', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'bihun', name: 'Bihun beras kering', amount: 60, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'wortel', name: 'Wortel kecil (±25 g, iris korek api)', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
+      { id: 'kol', name: 'Kol (±25 g, iris tipis)', amount: 1, unit: 'lembar', category: 'sayur_buah' },
+      { id: 'sawi_hijau', name: 'Sawi hijau (±30 g, potong 3 cm, pisahkan batang & daun)', amount: 2, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah (cincang halus)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'kecap_asin', name: 'Kecap asin', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'air', name: 'Air untuk menumis', amount: 1, unit: 'sdm', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Seduh bihun dengan air hangat hingga lembut, tiriskan.',
-      'Tumis bawang dan buat orak-arik telur.',
-      'Masukkan sayuran, lalu bihun, bumbui kecap manis dan garam, aduk rata.'
+      'Siapkan bihun. Lunakkan bihun sesuai petunjuk kemasan. Begitu helainya lentur dan mudah dipisahkan, segera tiriskan hingga airnya turun. Bihun akan matang lagi saat ditumis.',
+      'Campur bumbu kecap. Aduk kecap manis, kecap asin, merica, dan 1 sdm air dalam mangkuk kecil agar bumbu mudah merata.',
+      'Tumis bawang dan sayuran. Panaskan minyak di wajan dengan api sedang. Tumis bawang merah dan bawang putih hingga harum. Masukkan wortel dan batang sawi, lalu tumis sekitar 2 menit. Tambahkan kol dan daun sawi, lalu aduk hingga daunnya mulai layu.',
+      'Masukkan bihun. Tuang campuran kecap ke atas bihun di dalam wajan. Gunakan dua spatula untuk mengangkat dan membalik bihun perlahan agar helainya tetap utuh. Masak sekitar 2–3 menit hingga warnanya merata dan cairan terserap.',
+      'Cicipi dan sajikan. Jika bihun masih agak keras sementara wajan sudah kering, tambahkan 1 sdm air dan aduk sebentar hingga empuk. Angkat dan sajikan hangat.'
     ]
   },
   {
