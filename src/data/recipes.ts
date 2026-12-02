@@ -79,23 +79,24 @@ export const RECIPES: Recipe[] = [
     id: 'tahu-kecap',
     name: 'Tahu Kecap',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/tahu-kecap.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/tahu-kecap.jpg?v=2',
     ingredients: [
-      { id: 'tahu_putih', name: 'Tahu putih', amount: 4, unit: 'kotak', category: 'lauk_protein' },
-      { id: 'kecap_manis', name: 'Kecap manis', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'garam', name: 'Garam', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
+      { id: 'tahu_putih', name: 'Tahu putih padat (potong dadu 2 cm)', amount: 125, unit: 'gram', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air (45 ml)', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'cabai_rawit', name: 'Cabai rawit (iris tipis, opsional)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'garam', name: 'Garam (sejumput bila perlu)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Potong dadu tahu putih, goreng hingga berkulit keemasan, tiriskan.',
-      'Tumis bawang merah, bawang putih, dan cabai merah hingga wangi.',
-      'Masukkan tahu goreng, beri kecap manis, sedikit air, garam, dan merica.',
-      'Aduk rata hingga bumbu terserap, taburi daun bawang iris sebelum diangkat.'
+      'Goreng tahu. Tiriskan tahu, lalu tepuk perlahan dengan tisu dapur hingga permukaannya cukup kering. Panaskan minyak di wajan kecil dengan api sedang. Tata tahu dalam satu lapisan. Tunggu hingga sisi bawahnya keemasan sebelum dibalik agar tahu tetap utuh. Goreng sekitar 5–7 menit, lalu angkat.',
+      'Tumis bumbu. Sisakan sekitar 1 sendok teh minyak di wajan. Tumis bawang merah hingga layu. Masukkan bawang putih dan cabai jika suka, lalu aduk hingga harum.',
+      'Masak tahu bersama kecap. Kecilkan api. Tuang air, tambahkan kecap manis dan merica, lalu aduk rata. Saat saus mulai mendidih perlahan, masukkan tahu. Masak selama 2–4 menit sambil sesekali membalik tahu agar semua sisinya terlapisi bumbu.',
+      'Cicipi dan sajikan. Saat saus sudah mengilap dan melekat pada tahu, cicipi dan tambahkan garam jika perlu. Matikan api selagi masih ada sedikit saus di dasar wajan. Sajikan hangat.'
     ]
   },
   {
