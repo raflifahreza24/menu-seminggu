@@ -25,7 +25,7 @@ const CATEGORY_PRESETS: Record<DishCategory, { label: string; image: string }[]>
     { label: 'Ayam / Daging', image: '/images/dishes/ayam-kecap.jpg?v=2' },
     { label: 'Telur', image: '/images/dishes/telur-dadar.jpg?v=2' },
     { label: 'Tahu / Tempe', image: '/images/dishes/tempe-orek.jpg?v=2' },
-    { label: 'Ikan', image: '/images/dishes/ikan-kembung-goreng.jpg' },
+    { label: 'Ikan', image: '/images/dishes/ikan-kembung-goreng.jpg?v=2' },
   ],
   sayur: [
     { label: 'Sayur Sop / Kuah', image: '/images/dishes/sayur-sop.jpg?v=2' },

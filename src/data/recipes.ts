@@ -179,21 +179,23 @@ export const RECIPES: Recipe[] = [
     id: 'ikan-kembung-goreng',
     name: 'Ikan Kembung Goreng',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/ikan-kembung-goreng.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/ikan-kembung-goreng.jpg?v=2',
     ingredients: [
-      { id: 'ikan_kembung', name: 'Ikan kembung segar', amount: 2, unit: 'ekor', category: 'lauk_protein' },
-      { id: 'jeruk_nipis', name: 'Jeruk nipis', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'kunyit', name: 'Kunyit bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
-      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 150, unit: 'ml', category: 'bumbu_dapur' },
-      { id: 'garam', name: 'Garam', amount: 1, unit: 'sdt', category: 'bumbu_dapur' }
+      { id: 'ikan_kembung', name: 'Ikan kembung sedang (±150–200 g)', amount: 1, unit: 'ekor', category: 'lauk_protein' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'kunyit', name: 'Kunyit (kupas)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air (untuk melarutkan bumbu)', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng (kedalaman ±1 cm di wajan)', amount: 1, unit: 'secukupnya', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Bersihkan ikan, lumuri jeruk nipis dan garam.',
-      'Balurkan bumbu marinasi kunyit dan ketumbar.',
-      'Goreng hingga kering renyah di kedua sisi.'
+      'Siapkan ikan. Buang insang dan isi perut, lalu bersihkan bagian dalam ikan. Tepuk permukaannya dengan tisu dapur hingga kering. Buat 2–3 sayatan dangkal di setiap sisi agar bumbu dapat masuk.',
+      'Lumuri dengan bumbu. Ulek bawang putih, kunyit, ketumbar, dan garam. Tambahkan 1 sendok teh air agar bumbu mudah dioleskan. Ratakan pada permukaan ikan, sela sayatan, dan rongga perut. Diamkan sekitar 10 menit di kulkas.',
+      'Goreng sisi pertama. Panaskan minyak dengan api sedang. Sisihkan gumpalan bumbu yang berlebih agar tidak cepat gosong, lalu masukkan ikan perlahan. Goreng sekitar 4–5 menit hingga sisi bawahnya keemasan dan mudah dilepas dengan spatula.',
+      'Balik dan periksa kematangan. Balik ikan sekali dengan spatula lebar. Goreng sisi lainnya sekitar 3–5 menit, tergantung ketebalan ikan. Periksa bagian paling tebal di belakang kepala. Daging yang matang tampak buram hingga ke dekat tulang dan mudah terurai dengan garpu.',
+      'Tiriskan dan sajikan. Angkat ikan dan tiriskan sebentar di atas rak atau saringan agar kulitnya tetap garing. Sajikan hangat.'
     ]
   },
   {
