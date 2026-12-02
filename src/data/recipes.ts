@@ -32,21 +32,22 @@ export const RECIPES: Recipe[] = [
     id: 'telur-dadar',
     name: 'Telur Dadar',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/telur-dadar.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/telur-dadar.jpg?v=2',
     ingredients: [
-      { id: 'telur', name: 'Telur ayam', amount: 3, unit: 'butir', category: 'lauk_protein' },
-      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'garam', name: 'Garam & lada', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah kecil (iris tipis)', amount: 1, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang kecil (iris tipis)', amount: 0.5, unit: 'batang', category: 'sayur_buah' },
+      { id: 'cabai_rawit', name: 'Cabai rawit (iris tipis, opsional)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'merica', name: 'Merica bubuk (sejumput, opsional)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Kocok telur bersama irisan daun bawang, bawang merah, cabai, dan garam hingga berbusa.',
-      'Panaskan minyak cukup banyak di wajan.',
-      'Tuang adonan telur, goreng hingga pinggirannya kecokelatan renyah dan bagian tengah matang bersarang.',
-      'Balik perlahan, angkat dan tiriskan.'
+      'Kocok telur. Pecahkan telur ke dalam mangkuk. Tambahkan garam dan merica, lalu kocok dengan garpu hingga putih dan kuningnya menyatu. Masukkan irisan bawang merah, daun bawang, dan cabai jika suka. Aduk rata.',
+      'Panaskan minyak. Ratakan minyak di dasar wajan kecil dan panaskan dengan api sedang. Tuang adonan telur. Jika terdengar desis ringan dan tepinya mulai memadat, panasnya sudah pas.',
+      'Masak sisi pertama. Ratakan irisan bawang dengan spatula dan biarkan telur matang selama sekitar 1–2 menit. Saat pinggirannya keemasan dan permukaannya hampir padat, selipkan spatula lebar ke bawah dadar lalu balik perlahan.',
+      'Matangkan sisi kedua. Masak sekitar 30–60 detik lagi hingga kedua sisi keemasan dan bagian tengahnya matang. Angkat dan sajikan hangat.'
     ]
   },
   {
