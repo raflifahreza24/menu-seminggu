@@ -384,20 +384,27 @@ export const RECIPES: Recipe[] = [
     id: 'capcay-kuah',
     name: 'Capcay',
     category: 'sayur',
-    defaultServings: 2,
-    image: '/images/dishes/capcay-kuah.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/capcay-kuah.jpg?v=2',
     ingredients: [
-      { id: 'wortel', name: 'Wortel', amount: 2, unit: 'buah', category: 'sayur_buah' },
-      { id: 'kembang_kol', name: 'Kembang kol', amount: 80, unit: 'gram', category: 'sayur_buah' },
-      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
-      { id: 'bawang_bombay', name: 'Bawang bombay', amount: 0.5, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'saus_tiram', name: 'Saus tiram', amount: 1.5, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'wortel', name: 'Wortel (±30 g, iris serong 2–3 mm)', amount: 0.5, unit: 'buah', category: 'sayur_buah' },
+      { id: 'kembang_kol', name: 'Kembang kol (potong kuntum kecil)', amount: 50, unit: 'gram', category: 'sayur_buah' },
+      { id: 'sawi_putih', name: 'Sawi putih (±35 g, pisahkan batang & daun)', amount: 1, unit: 'lembar', category: 'sayur_buah' },
+      { id: 'sawi_hijau', name: 'Sawi hijau (±35 g, pisahkan batang & daun)', amount: 2, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih besar (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'saus_tiram', name: 'Saus tiram', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'air', name: 'Air untuk kuah', amount: 100, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'maizena', name: 'Tepung maizena (larutkan dalam 1 sdm air dingin)', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sejumput bila perlu)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Tumis bawang bombay dan bawang putih cincang hingga wangi.',
-      'Masukkan wortel dan kembang kol dengan sedikit air dan saus tiram.',
-      'Tambahkan sawi hijau, aduk cepat hingga matang renyah.'
+      'Siapkan sayuran. Cuci dan tiriskan semua sayuran. Iris wortel dan potong kembang kol sesuai ukuran pada tabel. Iris bagian batang sawi selebar 1 cm dan potong daunnya selebar 3–4 cm. Pisahkan batang dari daun karena waktu matangnya berbeda.',
+      'Tumis bawang dan wortel. Panaskan minyak di wajan dengan api sedang. Tumis bawang putih sekitar 30 detik hingga harum. Masukkan wortel dan kembang kol, lalu aduk selama 1 menit.',
+      'Masak sayuran yang lebih keras. Tuang 100 ml air, lalu tambahkan saus tiram dan merica. Setelah kuah mendidih, tutup wajan dan masak selama 2–3 menit. Saat wortel mulai mudah ditusuk garpu, masukkan batang sawi putih dan sawi hijau. Aduk dan masak sekitar 1 menit.',
+      'Masukkan daun dan kentalkan kuah. Tambahkan daun sawi, lalu aduk sampai mulai layu. Aduk kembali larutan maizena karena tepungnya mudah mengendap. Saat kuah mendidih perlahan, tuangkan larutan sedikit demi sedikit sambil diaduk. Hentikan ketika kuah cukup kental untuk melapisi sayuran. Masak sekitar 30 detik lagi.',
+      'Cicipi dan sajikan. Tambahkan sedikit garam jika perlu karena saus tiram sudah asin. Segera pindahkan capcay ke piring agar sayuran tetap sedikit renyah.'
     ]
   },
   {
