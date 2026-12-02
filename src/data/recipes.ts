@@ -660,17 +660,27 @@ export const RECIPES: Recipe[] = [
     id: 'kwetiau-kuah-telur',
     name: 'Kwetiau kuah telur',
     category: 'lengkap',
-    defaultServings: 2,
-    image: '/images/dishes/kwetiau-kuah-telur.webp',
+    defaultServings: 1,
+    image: '/images/dishes/kwetiau-kuah-telur.jpg?v=2',
     ingredients: [
-      { id: 'kwetiau', name: 'Kwetiau basah', amount: 250, unit: 'gram', category: 'bumbu_dapur' },
-      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
-      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' },
-      { id: 'wortel', name: 'Wortel iris tipis', amount: 1, unit: 'buah', category: 'sayur_buah' }
+      { id: 'kwetiau', name: 'Kwetiau basah (atau 60 g kwetiau kering)', amount: 150, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'telur', name: 'Telur ayam (kocok lepas)', amount: 1, unit: 'butir', category: 'lauk_protein' },
+      { id: 'sawi_hijau', name: 'Sawi hijau (potong 3 cm, pisahkan batang & daun)', amount: 2, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang (iris tipis)', amount: 0.5, unit: 'batang', category: 'sayur_buah' },
+      { id: 'kaldu_ayam', name: 'Kaldu ayam tawar / air', amount: 350, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'kecap_asin', name: 'Kecap asin', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'saus_tiram', name: 'Saus tiram', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica putih bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'garam', name: 'Garam (jika diperlukan)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Tumis bawang putih, tuang air kaldu dan kocokan telur.',
-      'Masukkan sayuran dan kwetiau, masak sebentar lalu angkat.'
+      'Siapkan kwetiau. Untuk kwetiau basah, pisahkan helainya perlahan. Jika saling menempel, siram sebentar dengan air hangat lalu tiriskan. Untuk kwetiau kering, lunakkan sesuai petunjuk kemasan hingga lentur tetapi masih sedikit kenyal, lalu tiriskan.',
+      'Buat kuah. Panaskan minyak dalam panci kecil dengan api sedang. Tumis bawang putih hingga harum. Tuang kaldu, lalu tambahkan kecap asin, saus tiram, dan merica. Aduk hingga rata dan biarkan mendidih.',
+      'Masak batang sawi dan telur. Masukkan batang sawi dan masak sekitar 1 menit. Kecilkan api hingga kuah mendidih perlahan. Tuang telur kocok sedikit demi sedikit dengan gerakan melingkar. Tunggu sekitar 15 detik hingga telur mulai mengeras, lalu aduk perlahan satu kali agar terbentuk serat telur.',
+      'Masukkan kwetiau dan daun sawi. Aduk perlahan agar helai kwetiau tetap utuh. Masak sekitar 1–2 menit hingga kwetiau panas, daun sawi layu, dan telur matang.',
+      'Sajikan. Masukkan daun bawang dan cicipi kuahnya. Tambahkan sedikit garam jika perlu, lalu angkat dan sajikan selagi panas agar tekstur kwetiau tetap kenyal.'
     ]
   }
 ];
