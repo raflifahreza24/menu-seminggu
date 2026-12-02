@@ -130,22 +130,23 @@ export const RECIPES: Recipe[] = [
     id: 'tempe-mendoan',
     name: 'Tempe Mendoan',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/tempe-mendoan.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/tempe-mendoan.jpg?v=2',
     ingredients: [
-      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
-      { id: 'tepung_terigu', name: 'Tepung terigu', amount: 6, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
-      { id: 'kunyit', name: 'Kunyit bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 100, unit: 'ml', category: 'bumbu_dapur' }
+      { id: 'tempe', name: 'Tempe (iris melebar 2–3 mm)', amount: 75, unit: 'gram', category: 'lauk_protein' },
+      { id: 'tepung_terigu', name: 'Tepung terigu rata (±25 g)', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang kecil (iris tipis)', amount: 0.5, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_putih', name: 'Bawang putih kecil (haluskan)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air (tambahkan bertahap)', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng (kedalaman 1–2 cm di wajan kecil)', amount: 1, unit: 'secukupnya', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Iris tipis tempe melebar.',
-      'Campur tepung terigu, bumbu halus, irisan daun bawang, dan air.',
-      'Celupkan tempe ke adonan tepung.',
-      'Goreng sebentar dalam minyak panas.'
+      'Buat adonan pelapis. Campurkan tepung terigu, bawang putih, ketumbar, dan garam. Tuang 2 sendok makan air sambil diaduk hingga licin, lalu masukkan daun bawang. Jika adonan masih terlalu pekat, tambahkan sisa air sedikit demi sedikit. Adonan yang pas melapisi tempe secara merata dan menetes perlahan saat diangkat.',
+      'Panaskan minyak dan balut tempe. Panaskan minyak dengan api sedang cenderung besar. Teteskan sedikit adonan ke dalam minyak. Jika langsung berbuih dan naik ke permukaan, celupkan irisan tempe satu per satu ke dalam adonan hingga kedua sisinya terlapisi.',
+      'Goreng sebentar. Masukkan 1–2 lembar tempe agar mudah dibalik. Goreng sekitar 45–60 detik pada sisi pertama, hingga lapisannya menyatu dan bisa diangkat dengan spatula. Balik sekali, lalu goreng sisi lainnya sekitar 30–60 detik. Angkat saat lapisan tepung sudah matang, berwarna krem kekuningan, dan masih lentur.',
+      'Tiriskan dan sajikan. Letakkan mendoan sebentar di atas saringan agar kelebihan minyak menetes. Sajikan hangat saat lapisannya masih lembut.'
     ]
   },
   {
