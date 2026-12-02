@@ -440,18 +440,26 @@ export const RECIPES: Recipe[] = [
     id: 'oseng-tauge-tahu',
     name: 'Oseng Tauge Tahu',
     category: 'sayur',
-    defaultServings: 2,
-    image: '/images/dishes/oseng-tauge-tahu.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/oseng-tauge-tahu.jpg?v=2',
     ingredients: [
-      { id: 'tauge', name: 'Tauge panjang segar', amount: 150, unit: 'gram', category: 'sayur_buah' },
-      { id: 'tahu_putih', name: 'Tahu putih', amount: 2, unit: 'kotak', category: 'lauk_protein' },
-      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'saus_tiram', name: 'Saus tiram', amount: 1, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'tauge', name: 'Tauge kacang hijau', amount: 75, unit: 'gram', category: 'sayur_buah' },
+      { id: 'tahu_putih', name: 'Tahu putih padat (potong dadu 1,5 cm)', amount: 100, unit: 'gram', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting (iris serong, opsional)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'daun_bawang', name: 'Daun bawang kecil (iris serong)', amount: 0.5, unit: 'batang', category: 'sayur_buah' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Tumis bawang putih dan cabai merah hingga harum.',
-      'Masukkan tauge, tahu goreng setengah matang, dan daun bawang.',
-      'Beri saus tiram, oseng cepat dengan api besar 1 menit.'
+      'Siapkan tauge dan tahu. Cuci tauge, buang kulit kacang yang terlepas, lalu tiriskan agar tumisan tidak berair. Tepuk potongan tahu perlahan dengan tisu dapur hingga permukaannya cukup kering.',
+      'Goreng tahu. Panaskan minyak di wajan datar dengan api sedang. Tata tahu dalam satu lapisan. Biarkan sisi bawahnya keemasan sebelum dibalik agar tahu tidak hancur. Goreng sekitar 5–7 menit hingga beberapa sisinya kecokelatan, lalu angkat.',
+      'Tumis bumbu. Gunakan sisa minyak di wajan untuk menumis bawang merah hingga layu. Masukkan bawang putih dan cabai jika suka, lalu aduk hingga harum.',
+      'Oseng tahu dan tauge. Masukkan kembali tahu. Tambahkan air, garam, dan merica, lalu aduk perlahan agar bumbunya merata. Besarkan api sedikit, masukkan tauge dan daun bawang, lalu aduk selama 1–2 menit hingga tauge panas merata dan batangnya mulai lentur tetapi masih renyah.',
+      'Cicipi dan sajikan. Sesuaikan garam, lalu segera pindahkan ke piring agar tauge tidak terus melunak di wajan.'
     ]
   },
 
