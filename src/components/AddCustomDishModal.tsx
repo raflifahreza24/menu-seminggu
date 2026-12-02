@@ -31,7 +31,7 @@ const CATEGORY_PRESETS: Record<DishCategory, { label: string; image: string }[]>
     { label: 'Sayur Sop / Kuah', image: '/images/dishes/sayur-sop.jpg?v=2' },
     { label: 'Sayur Bening', image: '/images/dishes/sayur-bening-bayam.jpg?v=2' },
     { label: 'Tumisan', image: '/images/dishes/tumis-kangkung.jpg?v=2' },
-    { label: 'Sayur Lodeh / Santan', image: '/images/dishes/sayur-lodeh.webp' },
+    { label: 'Sayur Lodeh / Santan', image: '/images/dishes/sayur-lodeh.jpg?v=2' },
   ],
   lengkap: [
     { label: 'Nasi Goreng', image: '/images/dishes/nasi-goreng-telur.webp' },

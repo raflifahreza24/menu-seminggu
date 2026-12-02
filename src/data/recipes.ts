@@ -411,18 +411,29 @@ export const RECIPES: Recipe[] = [
     id: 'lodeh-labu-siam',
     name: 'Sayur Lodeh',
     category: 'sayur',
-    defaultServings: 2,
-    image: '/images/dishes/sayur-lodeh.webp',
+    defaultServings: 1,
+    image: '/images/dishes/sayur-lodeh.jpg?v=2',
     ingredients: [
-      { id: 'labu_siam', name: 'Labu siam', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
-      { id: 'santan', name: 'Santan kelapa', amount: 65, unit: 'ml', category: 'bumbu_dapur' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' }
+      { id: 'labu_siam', name: 'Labu siam (kupas & potong dadu 1 cm)', amount: 50, unit: 'gram', category: 'sayur_buah' },
+      { id: 'kacang_panjang', name: 'Kacang panjang (potong 3–4 cm)', amount: 2, unit: 'batang', category: 'sayur_buah' },
+      { id: 'terong_ungu', name: 'Terong ungu (potong setengah lingkaran 1–1,5 cm)', amount: 50, unit: 'gram', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (iris tipis)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'lengkuas', name: 'Lengkuas (memarkan)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting (iris serong, opsional)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'santan', name: 'Santan cair', amount: 100, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 150, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sesuaikan selera)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'gula_pasir', name: 'Gula pasir (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Didihkan air bersama bumbu halus dan daun salam.',
-      'Masukkan labu siam dan tempe hingga empuk.',
-      'Tuangkan santan, aduk perlahan agar santan tidak pecah.'
+      'Siapkan sayuran. Cuci labu siam, kacang panjang, dan terong, lalu potong sesuai ukuran pada tabel. Biarkan kulit terong agar potongannya tetap utuh saat dimasak.',
+      'Tumis bumbu. Panaskan minyak dalam panci kecil dengan api sedang. Tumis bawang merah hingga layu, lalu masukkan bawang putih, daun salam, lengkuas, dan cabai jika suka. Aduk sebentar hingga harum.',
+      'Masak labu siam dan kacang panjang. Tuang 150 ml air dan didihkan. Masukkan labu siam, garam, dan gula. Rebus sekitar 3 menit, lalu tambahkan kacang panjang dan masak 2 menit lagi.',
+      'Tambahkan santan dan terong. Kecilkan api. Tuang santan perlahan sambil mengaduk kuah, lalu masukkan terong. Masak selama 4–6 menit hingga kuah bergelembung kecil. Aduk perlahan sesekali agar santan tetap menyatu dan terong tidak hancur.',
+      'Cicipi dan sajikan. Periksa potongan labu siam yang paling besar. Jika mudah ditusuk garpu dan terong sudah empuk, cicipi kuahnya dan sesuaikan garam. Matikan api, lalu sajikan hangat.'
     ]
   },
   {
