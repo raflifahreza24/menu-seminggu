@@ -629,19 +629,31 @@ export const RECIPES: Recipe[] = [
     id: 'nasi-gila',
     name: 'Nasi gila',
     category: 'lengkap',
-    defaultServings: 2,
-    image: '/images/dishes/nasi-gila.webp',
+    defaultServings: 1,
+    image: '/images/dishes/nasi-gila.jpg?v=2',
     ingredients: [
-      { id: 'beras', name: 'Beras / nasi putih pulen', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
-      { id: 'sosis_sapi', name: 'Sosis sapi', amount: 3, unit: 'buah', category: 'lauk_protein' },
-      { id: 'bakso_sapi', name: 'Bakso sapi', amount: 4, unit: 'buah', category: 'lauk_protein' },
-      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
-      { id: 'sawi_hijau', name: 'Sawi hijau', amount: 1, unit: 'ikat', category: 'sayur_buah' }
+      { id: 'beras', name: 'Nasi putih hangat (±180 g)', amount: 1, unit: 'piring', category: 'bumbu_dapur' },
+      { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
+      { id: 'bakso_sapi', name: 'Bakso sapi siap masak (iris tipis)', amount: 2, unit: 'butir', category: 'lauk_protein' },
+      { id: 'sosis_sapi', name: 'Sosis ayam / sapi kecil (iris serong)', amount: 1, unit: 'buah', category: 'lauk_protein' },
+      { id: 'kol', name: 'Kol (iris tipis)', amount: 1, unit: 'lembar', category: 'sayur_buah' },
+      { id: 'sawi_hijau', name: 'Sawi hijau (potong 3 cm, pisahkan batang & daun)', amount: 1, unit: 'batang', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah (cincang)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_rawit', name: 'Cabai rawit (iris tipis, jika suka pedas)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis (bumbu saus)', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'saus_sambal', name: 'Saus sambal (bumbu saus)', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'saus_tiram', name: 'Saus tiram (bumbu saus)', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air (bumbu saus)', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput, bumbu saus)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Tumis bawang bombay dan bawang putih, masukkan sosis, bakso, dan telur orak-arik.',
-      'Tambahkan sawi hijau, saus tiram, dan kecap manis.',
-      'Tuangkan di atas nasi hangat.'
+      'Campur saus. Aduk kecap manis, saus sambal, saus tiram, air, dan merica dalam mangkuk kecil.',
+      'Tumis bumbu dan telur. Panaskan minyak dengan api sedang. Tumis bawang merah, bawang putih, dan cabai sekitar 1 menit hingga harum. Geser ke sisi wajan, lalu pecahkan telur di bagian tengah. Orak-arik hingga telur menggumpal dan matang.',
+      'Masak bakso, sosis, dan sayuran. Masukkan irisan bakso dan sosis. Tumis 2–3 menit hingga panas merata. Tambahkan batang sawi dan kol, lalu aduk sekitar 1 menit. Masukkan daun sawi terakhir agar teksturnya tetap terjaga.',
+      'Tambahkan saus. Tuang campuran saus dan aduk 1–2 menit hingga bumbu melapisi semua bahan. Sisakan sedikit kuah kental untuk membasahi nasi. Jika tumisan terlalu kering, tambahkan 1 sdm air.',
+      'Sajikan. Taruh nasi putih hangat di piring, lalu siram tumisan beserta sausnya di atas nasi. Sajikan selagi panas.'
     ]
   },
   {
