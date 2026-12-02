@@ -103,23 +103,27 @@ export const RECIPES: Recipe[] = [
     id: 'ayam-goreng-lengkuas',
     name: 'Ayam Goreng Lengkuas',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/ayam-goreng-lengkuas.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/ayam-goreng-lengkuas.jpg?v=2',
     ingredients: [
-      { id: 'ayam', name: 'Daging ayam', amount: 350, unit: 'gram', category: 'lauk_protein' },
-      { id: 'lengkuas', name: 'Lengkuas parut', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 4, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'kunyit', name: 'Kunyit bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
-      { id: 'serai', name: 'Serai memar', amount: 1, unit: 'batang', category: 'bumbu_dapur' },
-      { id: 'daun_salam', name: 'Daun salam', amount: 2, unit: 'lembar', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 150, unit: 'ml', category: 'bumbu_dapur' }
+      { id: 'ayam', name: 'Paha ayam bertulang (sekitar 150–180 g)', amount: 1, unit: 'potong', category: 'lauk_protein' },
+      { id: 'lengkuas', name: 'Lengkuas segar (kupas & parut)', amount: 25, unit: 'gram', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'kunyit', name: 'Kunyit (kupas)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'serai', name: 'Serai (memarkan bagian putihnya)', amount: 0.5, unit: 'batang', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 150, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng (untuk menggoreng di wajan kecil)', amount: 1, unit: 'secukupnya', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Ungkep ayam bersama bumbu halus, lengkuas parut, serai, daun salam, dan air hingga ayam matang dan empuk.',
-      'Tiriskan ayam dan pisahkan serundeng lengkuasnya.',
-      'Goreng ayam hingga kecokelatan, lalu goreng serundeng lengkuas hingga renyah keemasan.',
-      'Sajikan ayam bertabur serundeng lengkuas gurih.'
+      'Siapkan bumbu. Ulek bawang merah, bawang putih, kunyit, ketumbar, dan garam hingga halus. Parut lengkuas secara terpisah supaya seratnya tetap terasa saat digoreng.',
+      'Ungkep ayam. Masukkan ayam, bumbu halus, lengkuas parut, daun salam, serai, dan air ke dalam panci kecil. Didihkan, lalu kecilkan api dan tutup panci. Masak sekitar 20–25 menit sambil membalik ayam sekali. Jika air hampir habis sementara ayam belum matang, tambahkan 1–2 sendok makan air. Untuk memastikan kematangan, ukur bagian daging paling tebal tanpa menyentuh tulang. Suhunya perlu mencapai 74 °C.',
+      'Tiriskan ayam dan lengkuas. Angkat ayam ke piring. Keluarkan daun salam dan serai, lalu saring sisa bumbu ungkep. Tekan perlahan ampas lengkuas dengan punggung sendok untuk mengurangi airnya agar lebih mudah garing.',
+      'Goreng ayam. Panaskan minyak dengan api sedang. Goreng ayam yang sudah diungkep sekitar 2–3 menit per sisi hingga permukaannya keemasan. Angkat dan tiriskan.',
+      'Goreng taburan lengkuas. Kecilkan api, lalu masukkan ampas lengkuas yang sudah ditiriskan. Aduk agar seratnya matang merata. Segera angkat dengan saringan halus saat warnanya keemasan muda karena lengkuas masih akan menggelap setelah diangkat. Tiriskan, lalu taburkan di atas ayam sesaat sebelum disajikan.'
     ]
   },
   {
