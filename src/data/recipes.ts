@@ -279,18 +279,28 @@ export const RECIPES: Recipe[] = [
     id: 'tahu-tempe-bacem',
     name: 'Tahu & Tempe Bacem',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/tahu-tempe-bacem.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/tahu-tempe-bacem.jpg?v=2',
     ingredients: [
-      { id: 'tahu_putih', name: 'Tahu putih', amount: 3, unit: 'kotak', category: 'lauk_protein' },
-      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
-      { id: 'gula_merah', name: 'Gula merah sisir', amount: 2.5, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'kecap_manis', name: 'Kecap manis', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' }
+      { id: 'tahu_putih', name: 'Tahu putih padat (±80 g, belah dua)', amount: 1, unit: 'buah', category: 'lauk_protein' },
+      { id: 'tempe', name: 'Tempe (potong 2 iris tebal ±1,5 cm)', amount: 60, unit: 'gram', category: 'lauk_protein' },
+      { id: 'air_kelapa', name: 'Air kelapa tawar / air biasa', amount: 150, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'gula_merah', name: 'Gula merah sisir (±10 g)', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'lengkuas', name: 'Lengkuas (memarkan)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'asam_jawa', name: 'Asam jawa (larutkan dengan 1 sdm air hangat & saring)', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak untuk menggoreng', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah (bumbu halus)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (bumbu halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk (bumbu halus)', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (bumbu halus)', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Rebus tahu dan tempe bersama bumbu halus, kecap, dan gula merah hingga air menyusut.',
-      'Goreng sebentar sebelum disajikan.'
+      'Siapkan kuah bacem. Haluskan bawang merah, bawang putih, ketumbar, dan garam. Masukkan ke dalam panci kecil bersama air kelapa, gula merah, kecap manis, daun salam, lengkuas, dan air asam jawa. Aduk rata.',
+      'Ungkep tahu dan tempe. Tata potongan tahu dan tempe dalam satu lapis agar semuanya terkena kuah. Panaskan hingga kuah mulai mendidih, lalu kecilkan api dan tutup panci. Masak selama 20–25 menit. Balik sekali secara perlahan di pertengahan waktu agar bumbu meresap merata dan tahu tetap utuh.',
+      'Pekatkan bumbu. Buka tutup panci dan lanjutkan memasak selama 5–10 menit, sampai kuah tinggal sedikit dan melapisi tahu serta tempe. Angkat dan tiriskan sebentar.',
+      'Goreng sebentar. Panaskan minyak di wajan dengan api sedang-kecil. Goreng tahu dan tempe sekitar 1 menit per sisi hingga permukaannya kecokelatan. Angkat dan sajikan hangat. Bumbu gula merah cepat menggelap, jadi periksa bagian bawah sebelum membalik.'
     ]
   },
 
