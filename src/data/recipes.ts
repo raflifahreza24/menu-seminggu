@@ -54,24 +54,25 @@ export const RECIPES: Recipe[] = [
     id: 'tempe-orek',
     name: 'Tempe Orek',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/tempe-orek.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/tempe-orek.jpg?v=2',
     ingredients: [
-      { id: 'tempe', name: 'Tempe papan', amount: 0.5, unit: 'papan', category: 'lauk_protein' },
-      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'gula_merah', name: 'Gula merah sisir', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 3, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 2, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'daun_salam', name: 'Daun salam', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
-      { id: 'lengkuas', name: 'Lengkuas memar', amount: 1, unit: 'ruas', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 50, unit: 'ml', category: 'bumbu_dapur' }
+      { id: 'tempe', name: 'Tempe', amount: 100, unit: 'gram', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (iris tipis)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting (iris serong, opsional)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam kecil', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'lengkuas', name: 'Lengkuas (memarkan)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sejumput, bila perlu)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Potong tempe korek api kecil, goreng hingga kering atau setengah kering sesuai selera, tiriskan.',
-      'Tumis bawang merah, bawang putih, cabai, daun salam, dan lengkuas sampai harum.',
-      'Masukkan gula merah, kecap manis, dan sedikit air, masak sampai berserabut karamel.',
-      'Masukkan tempe goreng, aduk cepat hingga bumbu membalut rata dan kering.'
+      'Potong dan goreng tempe. Potong tempe berbentuk korek api tebal, sekitar ½ × ½ × 3 cm. Panaskan minyak di wajan datar dengan api sedang. Ratakan tempe dalam satu lapisan, lalu goreng selama 5–7 menit sambil sesekali dibalik. Angkat saat permukaannya keemasan dan bagian dalamnya masih empuk.',
+      'Tumis bumbu. Sisakan sekitar 1 sendok teh minyak di wajan. Tumis bawang merah hingga layu, lalu masukkan bawang putih, cabai, daun salam, dan lengkuas. Aduk hingga harum.',
+      'Masak bumbu kecap. Kecilkan api. Tuang air dan kecap manis, aduk rata, lalu tunggu hingga mulai berbuih. Air membantu kecap melapisi tempe secara merata.',
+      'Masukkan tempe. Aduk balik perlahan selama 2–3 menit hingga air menyusut dan kecap melapisi setiap potongan. Cicipi dan tambahkan sedikit garam jika perlu. Begitu tempe tampak mengilap dan bumbunya melekat, matikan api dan sajikan hangat.'
     ]
   },
   {
