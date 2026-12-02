@@ -252,19 +252,27 @@ export const RECIPES: Recipe[] = [
     id: 'tongkol-suwir-pedas',
     name: 'Tongkol Suwir Pedas',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/tongkol-suwir-pedas.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/tongkol-suwir-pedas.jpg?v=2',
     ingredients: [
-      { id: 'ikan_tongkol', name: 'Ikan tongkol pindang', amount: 200, unit: 'gram', category: 'lauk_protein' },
-      { id: 'kemangi', name: 'Daun kemangi', amount: 1, unit: 'ikat', category: 'sayur_buah' },
-      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 5, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'cabai_rawit', name: 'Cabai rawit merah', amount: 4, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'ikan_tongkol', name: 'Tongkol pindang matang (daging tanpa duri)', amount: 100, unit: 'gram', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 3, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'cabai_rawit', name: 'Cabai rawit merah (sesuai selera)', amount: 1.5, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'tomat', name: 'Tomat merah sedang (cincang)', amount: 0.25, unit: 'buah', category: 'sayur_buah' },
+      { id: 'daun_jeruk', name: 'Daun jeruk (sobek agar aromanya keluar)', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'gula_pasir', name: 'Gula pasir (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'garam', name: 'Garam (sejumput bila perlu)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Suwir ikan tongkol goreng.',
-      'Tumis bumbu cabai ulek kasar hingga harum.',
-      'Masukkan tongkol dan daun kemangi, aduk hingga layu.'
+      'Suwir tongkol. Pisahkan daging ikan mengikuti arah seratnya sambil memeriksa sisa duri halus. Biarkan sebagian suwiran berukuran agak besar agar ikan tidak mudah hancur saat ditumis.',
+      'Ulek bumbu. Ulek kasar bawang merah, bawang putih, cabai merah keriting, dan cabai rawit. Masukkan tomat cincang terakhir, lalu tekan sebentar agar sarinya keluar.',
+      'Tumis bumbu hingga matang. Panaskan minyak dengan api sedang. Masukkan bumbu ulek dan daun jeruk. Tumis sekitar 4–6 menit sambil diaduk hingga aroma langu cabai hilang dan air tomat menyusut.',
+      'Masukkan tongkol. Tambahkan suwiran ikan, air, dan gula. Aduk balik perlahan agar bumbu melapisi ikan. Masak dengan api sedang cenderung kecil selama 3–5 menit hingga tongkol panas merata, air menyusut, dan bumbu melekat.',
+      'Cicipi dan sajikan. Cicipi suwiran ikan bersama bumbunya. Karena tongkol pindang biasanya sudah asin, tambahkan garam hanya jika perlu. Angkat saat suwiran masih sedikit lembap, lalu sajikan hangat.'
     ]
   },
   {
