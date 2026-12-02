@@ -574,7 +574,7 @@ export const RECIPES: Recipe[] = [
     name: 'Nasi goreng telur',
     category: 'lengkap',
     defaultServings: 1,
-    image: '/images/dishes/nasi-goreng-telur.webp',
+    image: '/images/dishes/nasi-goreng-telur.jpg?v=2',
     ingredients: [
       { id: 'beras', name: 'Nasi putih matang dingin (±200 g, agak pera)', amount: 1, unit: 'piring', category: 'bumbu_dapur' },
       { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
