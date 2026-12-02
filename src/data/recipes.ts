@@ -153,21 +153,26 @@ export const RECIPES: Recipe[] = [
     id: 'telur-balado',
     name: 'Telur Balado',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/telur-balado.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/telur-balado.jpg?v=2',
     ingredients: [
-      { id: 'telur', name: 'Telur ayam', amount: 4, unit: 'butir', category: 'lauk_protein' },
-      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 6, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'cabai_rawit', name: 'Cabai rawit merah', amount: 3, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'tomat', name: 'Tomat merah', amount: 1, unit: 'buah', category: 'sayur_buah' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 3, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
+      { id: 'cabai_merah', name: 'Cabai merah keriting', amount: 3, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'cabai_rawit', name: 'Cabai rawit merah (jika suka lebih pedas)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'bawang_merah', name: 'Bawang merah kecil', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 0.5, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'tomat', name: 'Tomat merah sedang (±20 g)', amount: 0.25, unit: 'buah', category: 'sayur_buah' },
+      { id: 'garam', name: 'Garam (sejumput, sesuaikan selera)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'gula_pasir', name: 'Gula pasir (sejumput, sesuai selera)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air untuk merebus telur (hingga telur terendam)', amount: 1, unit: 'secukupnya', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Rebus telur hingga matang, kupas kulitnya lalu goreng sebentar.',
-      'Tumis sambal balado hingga harum tidak langu.',
-      'Masukkan telur, beri garam dan gula, aduk rata.'
+      'Rebus telur. Letakkan telur dalam panci kecil dan tuang air hingga terendam. Setelah air mendidih, kecilkan api dan rebus selama 10 menit. Pindahkan telur ke air dingin selama beberapa menit, lalu kupas dan keringkan permukaannya.',
+      'Ulek bumbu balado. Sambil menunggu telur matang, ulek kasar cabai merah, cabai rawit jika dipakai, bawang merah, bawang putih, dan garam. Masukkan tomat terakhir, lalu ulek sebentar agar sambal masih bertekstur.',
+      'Goreng telur sebentar. Panaskan minyak di wajan kecil dengan api sedang. Masukkan telur utuh dan balik perlahan selama 2–3 menit sampai beberapa sisinya keemasan. Angkat dan sisakan minyak di wajan.',
+      'Matangkan sambal. Tumis bumbu dengan api sedang cenderung kecil. Tambahkan gula dan aduk selama sekitar 4–6 menit hingga aroma langu cabai hilang, air tomat menyusut, dan sambal mengental. Cicipi dan sesuaikan garam.',
+      'Balut telur dengan sambal. Masukkan kembali telur ke wajan. Gulingkan perlahan sambil menyendokkan sambal ke permukaannya selama sekitar 1 menit. Angkat dan sajikan hangat bersama sisa sambal baladonya.'
     ]
   },
   {
