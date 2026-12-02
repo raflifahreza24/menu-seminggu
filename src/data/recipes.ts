@@ -573,20 +573,26 @@ export const RECIPES: Recipe[] = [
     id: 'nasi-goreng-telur',
     name: 'Nasi goreng telur',
     category: 'lengkap',
-    defaultServings: 2,
+    defaultServings: 1,
     image: '/images/dishes/nasi-goreng-telur.webp',
     ingredients: [
-      { id: 'beras', name: 'Beras / nasi putih dingin', amount: 300, unit: 'gram', category: 'bumbu_dapur' },
-      { id: 'telur', name: 'Telur ayam', amount: 2, unit: 'butir', category: 'lauk_protein' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'daun_bawang', name: 'Daun bawang', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
+      { id: 'beras', name: 'Nasi putih matang dingin (±200 g, agak pera)', amount: 1, unit: 'piring', category: 'bumbu_dapur' },
+      { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'cabai_rawit', name: 'Cabai rawit (iris tipis, jika suka pedas)', amount: 1, unit: 'buah', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'daun_bawang', name: 'Daun bawang (iris tipis)', amount: 0.5, unit: 'batang', category: 'sayur_buah' }
     ],
     steps: [
-      'Goreng telur mata sapi, sisihkan.',
-      'Tumis irisan bawang, buat orak-arik telur di samping wajan.',
-      'Masukkan nasi dingin, beri kecap manis dan saus tiram, aduk rata dengan api besar.'
+      'Siapkan nasi. Uraikan gumpalan nasi dengan garpu agar bumbu mudah tercampur saat digoreng.',
+      'Tumis bumbu. Panaskan minyak dalam wajan dengan api sedang. Tumis bawang merah sekitar 1 menit sampai layu. Masukkan bawang putih dan cabai, lalu aduk hingga harum.',
+      'Buat telur orak-arik. Geser bumbu ke tepi wajan. Pecahkan telur di bagian tengah, biarkan sebentar hingga bagian bawahnya mulai mengeras, lalu aduk perlahan sampai membentuk potongan kecil.',
+      'Goreng nasi. Masukkan nasi dan besarkan api ke sedang-besar. Aduk bersama telur dan bumbu selama 1–2 menit. Tambahkan kecap manis, garam, dan merica. Aduk lagi sekitar 2 menit sampai warna nasi merata dan seluruh nasi panas.',
+      'Selesaikan. Masukkan daun bawang dan aduk sebentar hingga harum. Cicipi, sesuaikan garam jika perlu, lalu angkat dan sajikan hangat.'
     ]
   },
   {
