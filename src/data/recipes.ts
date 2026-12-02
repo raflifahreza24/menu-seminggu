@@ -202,21 +202,26 @@ export const RECIPES: Recipe[] = [
     id: 'empal-daging',
     name: 'Empal Daging',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/empal-daging.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/empal-daging.jpg?v=2',
     ingredients: [
-      { id: 'daging_sapi', name: 'Daging sapi has', amount: 250, unit: 'gram', category: 'lauk_protein' },
-      { id: 'gula_merah', name: 'Gula merah sisir', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'bawang_merah', name: 'Bawang merah', amount: 4, unit: 'butir', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
-      { id: 'daun_salam', name: 'Daun salam', amount: 2, unit: 'lembar', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 100, unit: 'ml', category: 'bumbu_dapur' }
+      { id: 'daging_sapi', name: 'Daging sapi bagian paha (biarkan 1 potong)', amount: 125, unit: 'gram', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'ketumbar', name: 'Ketumbar bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'gula_merah', name: 'Gula merah (sisir halus)', amount: 1, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam', amount: 0.25, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'daun_salam', name: 'Daun salam kecil', amount: 1, unit: 'lembar', category: 'bumbu_dapur' },
+      { id: 'lengkuas', name: 'Lengkuas (memarkan)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'santan', name: 'Santan cair', amount: 50, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'air', name: 'Air untuk merebus (hingga daging terendam)', amount: 350, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdm', category: 'bumbu_dapur' }
     ],
     steps: [
-      'Rebus daging sapi hingga empuk, lalu iris pipih searah serat.',
-      'Ungkep bersama bumbu halus dan gula merah hingga meresap.',
-      'Goreng sebentar dalam minyak panas.'
+      'Rebus daging hingga empuk. Masukkan daging dan air ke panci kecil. Didihkan, lalu kecilkan api dan tutup panci. Rebus perlahan sekitar 40–60 menit. Periksa dengan garpu. Jika masih terasa alot, lanjutkan merebus dan tambahkan air panas bila perlu. Angkat saat garpu mudah menembus daging tetapi potongannya masih utuh. Sisihkan 50 ml air rebusan.',
+      'Iris dan gepuk daging. Setelah cukup dingin untuk dipegang, perhatikan arah seratnya. Iris melintang serat setebal sekitar 1 cm agar empal mudah digigit. Pukul perlahan dengan ulekan hingga sedikit pipih dan seratnya meregang.',
+      'Ungkep bersama bumbu. Haluskan bawang merah, bawang putih, ketumbar, dan garam. Masukkan ke wajan kecil bersama santan, 50 ml air rebusan, gula merah, daun salam, dan lengkuas. Aduk hingga gula larut, lalu masukkan irisan daging. Masak dengan api kecil sekitar 10–15 menit sambil sesekali membalik daging. Angkat saat cairan menyusut dan bumbu melekat.',
+      'Goreng sebentar. Panaskan minyak dengan api sedang cenderung kecil. Goreng empal sekitar 30–60 detik per sisi hingga permukaannya kecokelatan. Bumbu gula merah cepat menggelap, jadi angkat segera setelah pinggirannya sedikit garing agar bagian dalam tetap empuk. Tiriskan dan sajikan hangat.'
     ]
   },
   {
