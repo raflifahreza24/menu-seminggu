@@ -6,23 +6,26 @@ export const RECIPES: Recipe[] = [
     id: 'ayam-kecap',
     name: 'Ayam Kecap',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/ayam-kecap.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/ayam-kecap.jpg?v=2',
     ingredients: [
-      { id: 'ayam', name: 'Daging ayam', amount: 300, unit: 'gram', category: 'lauk_protein' },
-      { id: 'kecap_manis', name: 'Kecap manis', amount: 3, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'bawang_bombay', name: 'Bawang bombay', amount: 0.5, unit: 'buah', category: 'bumbu_dapur' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 3, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'jahe', name: 'Jahe', amount: 1, unit: 'ruas', category: 'bumbu_dapur' },
-      { id: 'merica', name: 'Merica bubuk', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 2, unit: 'sdm', category: 'bumbu_dapur' },
-      { id: 'garam', name: 'Garam & penyedap', amount: 0.5, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
+      { id: 'ayam', name: 'Daging ayam tanpa tulang (paha/dada, potong 2–3 cm)', amount: 100, unit: 'gram', category: 'lauk_protein' },
+      { id: 'tahu_putih', name: 'Tahu putih padat (potong dadu 2 cm)', amount: 75, unit: 'gram', category: 'lauk_protein' },
+      { id: 'bawang_merah', name: 'Bawang merah (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih (cincang halus)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'jahe', name: 'Jahe (memarkan)', amount: 1, unit: 'cm', category: 'bumbu_dapur' },
+      { id: 'kecap_manis', name: 'Kecap manis', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'air', name: 'Air (5 sdm)', amount: 75, unit: 'ml', category: 'bumbu_dapur' },
+      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 1, unit: 'sdm', category: 'bumbu_dapur' },
+      { id: 'garam', name: 'Garam (sejumput bila perlu)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Goreng ayam hingga setengah matang, lalu tiriskan.',
-      'Tumis irisan bawang bombay, bawang putih, dan jahe hingga harum.',
-      'Masukkan ayam goreng, kecap manis, merica, dan sedikit air.',
-      'Masak dengan api kecil hingga kuah mengental dan bumbu meresap.'
+      'Goreng tahu. Tiriskan tahu dan tepuk perlahan dengan tisu dapur hingga permukaannya kering. Panaskan minyak dalam wajan kecil dengan api sedang. Goreng tahu selama 4–5 menit, balik setelah sisi bawahnya keemasan, lalu angkat.',
+      'Tumis bumbu. Gunakan sisa minyak di wajan. Tumis bawang merah hingga layu, lalu masukkan bawang putih dan jahe. Aduk sekitar 30 detik hingga harum.',
+      'Masak ayam. Masukkan potongan ayam dan aduk selama 2–3 menit hingga permukaannya berubah warna. Tuang air, kecap manis, dan merica. Aduk rata. Saat kuah mulai mendidih, kecilkan api, tutup wajan, lalu masak sekitar 5 menit.',
+      'Masukkan tahu dan susutkan kuah. Balik tahu perlahan di dalam kuah. Masak tanpa tutup sekitar 3–5 menit hingga ayam matang seluruhnya dan kuah kecap cukup kental untuk melapisi ayam serta tahu. Jika kuah telanjur menyusut sebelum ayam matang, tambahkan 1–2 sendok makan air dan lanjutkan memasak.',
+      'Cicipi dan sajikan. Cicipi setelah kuah mengental karena rasanya akan lebih pekat. Tambahkan garam jika perlu, angkat jahenya, lalu sajikan ayam kecap tahu dengan nasi hangat.'
     ]
   },
   {
