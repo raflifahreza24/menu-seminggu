@@ -228,20 +228,24 @@ export const RECIPES: Recipe[] = [
     id: 'perkedel-kentang',
     name: 'Perkedel Kentang',
     category: 'lauk',
-    defaultServings: 2,
-    image: '/images/dishes/perkedel-kentang.jpg',
+    defaultServings: 1,
+    image: '/images/dishes/perkedel-kentang.jpg?v=2',
     ingredients: [
-      { id: 'kentang', name: 'Kentang', amount: 3, unit: 'buah', category: 'sayur_buah' },
-      { id: 'daging_sapi', name: 'Daging sapi cincang', amount: 50, unit: 'gram', category: 'lauk_protein' },
-      { id: 'telur', name: 'Telur ayam', amount: 1, unit: 'butir', category: 'lauk_protein' },
-      { id: 'daun_seledri', name: 'Daun seledri', amount: 1, unit: 'batang', category: 'sayur_buah' },
-      { id: 'bawang_putih', name: 'Bawang putih', amount: 2, unit: 'siung', category: 'bumbu_dapur' },
-      { id: 'minyak_goreng', name: 'Minyak goreng', amount: 100, unit: 'ml', category: 'bumbu_dapur' }
+      { id: 'kentang', name: 'Kentang (setelah dikupas)', amount: 150, unit: 'gram', category: 'sayur_buah' },
+      { id: 'bawang_merah', name: 'Bawang merah kecil (iris tipis)', amount: 2, unit: 'butir', category: 'bumbu_dapur' },
+      { id: 'bawang_putih', name: 'Bawang putih kecil (iris tipis)', amount: 1, unit: 'siung', category: 'bumbu_dapur' },
+      { id: 'daun_seledri', name: 'Seledri kecil (iris halus)', amount: 1, unit: 'tangkai', category: 'sayur_buah' },
+      { id: 'garam', name: 'Garam', amount: 0.125, unit: 'sdt', category: 'bumbu_dapur' },
+      { id: 'merica', name: 'Merica bubuk (sejumput)', amount: 0.1, unit: 'sdt', category: 'bumbu_dapur', isNotes: true },
+      { id: 'telur', name: 'Telur kocok (untuk pelapis)', amount: 1.5, unit: 'sdm', category: 'lauk_protein' },
+      { id: 'minyak_goreng', name: 'Minyak goreng (kedalaman 1–2 cm di wajan kecil)', amount: 1, unit: 'secukupnya', category: 'bumbu_dapur', isNotes: true }
     ],
     steps: [
-      'Goreng kentang lalu haluskan.',
-      'Campur dengan tumisan daging cincang, seledri, kuning telur, dan garam.',
-      'Bentuk bulatan, celup putih telur lalu goreng.'
+      'Goreng kentang. Potong kentang setebal sekitar 1 cm, lalu tepuk permukaannya hingga kering. Panaskan minyak dengan api sedang. Goreng kentang selama 8–10 menit sambil sesekali dibalik. Angkat ketika permukaannya kuning keemasan dan bagian tengahnya mudah ditusuk garpu. Tiriskan.',
+      'Siapkan bumbu. Kecilkan api, lalu goreng irisan bawang merah dan bawang putih hingga harum dan keemasan muda. Angkat, tiriskan, lalu ulek bersama garam dan merica.',
+      'Bentuk perkedel. Lumatkan kentang selagi hangat. Campurkan dengan bumbu halus dan seledri, lalu cicipi untuk menyesuaikan garam. Setelah cukup dingin untuk dipegang, bagi adonan menjadi 3 bagian. Padatkan dan bentuk bulat pipih setebal sekitar 1,5 cm. Rapikan bagian tepi yang retak agar perkedel tetap utuh saat digoreng.',
+      'Lapisi telur dan goreng. Panaskan kembali minyak dengan api sedang. Celupkan setiap perkedel ke telur kocok hingga terlapisi tipis, lalu masukkan perlahan ke wajan. Goreng sekitar 2 menit sampai sisi bawahnya kokoh dan keemasan. Balik sekali, lalu goreng sisi lainnya selama 1–2 menit hingga lapisan telur matang merata.',
+      'Tiriskan dan sajikan. Angkat menggunakan spatula berlubang dan tiriskan sebentar. Sajikan hangat saat bagian luarnya masih sedikit garing dan bagian dalamnya lembut.'
     ]
   },
   {
