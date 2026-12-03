@@ -241,7 +241,7 @@ export const MainDishCard: React.FC<MainDishCardProps> = ({
             </div>
 
             {/* Action Buttons */}
-            <div className="grid grid-cols-2 gap-2.5 lg:flex lg:items-center lg:gap-3">
+            <div data-tour="dish-actions" className="grid grid-cols-2 gap-2.5 lg:flex lg:items-center lg:gap-3">
               <button
                 onClick={onViewRecipe}
                 disabled={!day.isCook}

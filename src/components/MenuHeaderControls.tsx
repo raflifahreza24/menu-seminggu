@@ -34,7 +34,7 @@ export const MenuHeaderControls: React.FC<MenuHeaderControlsProps> = ({
         </div>
 
         {/* Right: Action Buttons */}
-        <div className="flex items-center justify-end gap-2.5 flex-shrink-0">
+        <div data-tour="header-controls" className="flex items-center justify-end gap-2.5 flex-shrink-0">
           {/* Unduh PDF Button */}
           <button
             onClick={onOpenPdfModal}

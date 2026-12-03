@@ -56,6 +56,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({
 
         {/* Tab 2: Belanja */}
         <button
+          data-tour="nav-belanja"
           onClick={() => onChangeTab('belanja')}
           className="flex flex-col items-center justify-center py-1 group focus:outline-none relative"
         >

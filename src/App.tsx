@@ -9,6 +9,7 @@ import { DishPickerModal } from './components/DishPickerModal';
 import { PortionModal } from './components/PortionModal';
 import { PeriodModal } from './components/PeriodModal';
 import { PdfModal } from './components/PdfModal';
+import { OnboardingTour, TOUR_COMPLETED_KEY } from './components/OnboardingTour';
 import {
   loadWeeklyPlan,
   saveWeeklyPlan,
@@ -41,6 +42,21 @@ export const App: React.FC = () => {
   const [isPortionOpen, setIsPortionOpen] = useState(false);
   const [isPeriodOpen, setIsPeriodOpen] = useState(false);
   const [isPdfOpen, setIsPdfOpen] = useState(false);
+  const [isTourOpen, setIsTourOpen] = useState(false);
+
+  // Auto-show animated tour once for first-time visitors
+  useEffect(() => {
+    if (isTestMode) return;
+    try {
+      const completed = localStorage.getItem(TOUR_COMPLETED_KEY);
+      if (!completed && currentTab === 'menu') {
+        const timer = window.setTimeout(() => setIsTourOpen(true), 500);
+        return () => window.clearTimeout(timer);
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, [isTestMode]);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -150,6 +166,13 @@ export const App: React.FC = () => {
 
   const selectedDay = activePlan ? activePlan.days[activePlan.selectedDayIndex] || activePlan.days[0] : null;
 
+  const handleStartTour = () => {
+    if (currentTab !== 'menu') {
+      handleChangeTab('menu');
+    }
+    setIsTourOpen(true);
+  };
+
   return (
     <div className="min-h-screen bg-[#FAF5ED] flex flex-col text-[#0D2214] selection:bg-[#235235] selection:text-white">
       {/* Top Header (Full width on desktop) */}
@@ -157,6 +180,7 @@ export const App: React.FC = () => {
         currentTab={currentTab}
         onChangeTab={handleChangeTab}
         shoppingBadgeCount={pendingCount}
+        onStartTour={handleStartTour}
       />
 
       {/* Main Content Area: Responsive container (430px on mobile, 1024px on desktop) */}
@@ -230,6 +254,12 @@ export const App: React.FC = () => {
             />
           </>
         )}
+
+        {/* Animated Onboarding Tour */}
+        <OnboardingTour
+          isOpen={isTourOpen}
+          onClose={() => setIsTourOpen(false)}
+        />
       </main>
     </div>
   );

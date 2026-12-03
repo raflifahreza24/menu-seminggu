@@ -43,7 +43,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
       />
 
       {/* MOBILE-ONLY: 7 Date Buttons */}
-      <div className="lg:hidden">
+      <div className="lg:hidden" data-tour="schedule">
         <DateButtonsRow
           days={plan.days}
           selectedIndex={plan.selectedDayIndex}
@@ -64,7 +64,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         </div>
 
         {/* Right Column (428px on desktop): Weekly Schedule Card */}
-        <div className="hidden lg:block lg:w-[428px] flex-shrink-0">
+        <div className="hidden lg:block lg:w-[428px] flex-shrink-0" data-tour="schedule">
           <WeeklyScheduleCard
             days={plan.days}
             selectedIndex={plan.selectedDayIndex}
